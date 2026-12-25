@@ -1,0 +1,52 @@
+.sound-options {
+  small{display:block;color:#6a5b49; margin:-3px 0 12px}
+  button{margin-top:12px;background:#e7eee7;color:#145d54}
+  select{min-width:110px}
+}
+.sound-preset{color:#10665b;background:#f2f5eb}
+.guitar-chords {
+ display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px;margin:6px 10px 0;
+ font-size:14px;
+ select{padding:7px}
+ button{background:#e7ede4;color:#17564c;min-height:36px}
+ output{font:600 15px monospace;white-space:pre;background:#312519;color:#ffedc3;border-radius:8px;padding:9px 13px}
+}
+.key-viewport{
+ position:absolute;inset:6% 15%;max-height:350px;margin:auto;
+ box-shadow:0 12px 24px #46290729,0 4px 0 #301c14;
+ background:linear-gradient(#523120,#30221a);border:9px solid #382820;border-top-width:14px;
+ border-radius:14px;overflow:auto;overscroll-behavior:contain;
+ scrollbar-color:#ceaf7b #392821;
+ isolation:isolate;
+}
+.key-viewport[data-scroll=true]{bottom:36px;scrollbar-width:none}
+input.scroll-keys[type=range]{position:absolute;bottom:2px;left:16%;width:68%;height:24px;margin:0}
+.key-bed{
+ display:flex;flex-direction:column;gap:9px;height:100%;user-select:none;touch-action:none;-webkit-touch-callout:none;
+ button{padding:0;min-height:0;font-size:clamp(11px,1.3vw,18px);line-height:1}
+ button[data-guide=true]:after{content:"";background:#c99d45;width:8px;height:8px;border-radius:50%;position:absolute;bottom:26%}
+ button[data-next=true]{outline:3px dashed #cd933d;outline-offset:-5px}
+ button[data-cue=true]{background:#fada8e!important;color:#35251c!important}
+ button[data-on=true]{background:linear-gradient(#108a77,#0a564c)!important;color:white;box-shadow:inset 0 -2px 0 #29574e;transform:translateY(2px)}
+}
+.key-row{
+ flex:1;position:relative;border-top:5px solid #9c392e;
+ button{position:absolute;top:0;height:100%;border-radius:0 0 6px 6px;
+ color:#735941;align-items:flex-end;padding-bottom:clamp(12px,3vh,32px);
+ background:linear-gradient(#cec6b4,#fffef7 15%,#fffcf5 87%,#f4ebda);
+ border:1px solid #8c8276;box-shadow:inset 0 -6px 0 #d6caba;
+ &[data-black=true]{z-index:1;height:62%;color:#fff9ec;border:1px solid #1c1815;
+ background:linear-gradient(95deg,#171515,#433f3a 12%,#242220 74%,#131212);box-shadow:inset 0 -9px 0 #131110,0 6px 5px #34221466;padding-bottom:15px;font-size:clamp(10px,1.1vw,15px)}
+ &:hover{filter:brightness(.94)}
+ }
+}
+.chord-pads{
+ display:grid;grid-template-columns:repeat(7,1fr);gap:5px;flex:1;
+ button{position:relative;background:#fffbee;color:#21493e}
+}
+@media(max-width:950px){.key-viewport{inset:6% 12%}}
+@media(max-width:650px){
+ .key-viewport{inset:5% 2%;border-width:6px;border-top-width:14px}
+ .guitar-chords{font-size:13px;button{padding:0 9px}output{font-size:13px}}
+ .chord-pads{grid-template-columns:repeat(5,1fr)}
+}

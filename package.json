@@ -1,0 +1,34 @@
+{
+  "name": "surtaal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run-next.mjs dev",
+    "build": "next build --webpack",
+    "start": "node scripts/run-next.mjs start",
+    "lint": "eslint src",
+    "test": "node --experimental-strip-types tests/check.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "latest",
+    "@types/three": "^0.188.0",
+    "lucide-react": "latest",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "sass": "^1",
+    "three": "^0.188.0",
+    "tone": "^15.1.22",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "prettier": "^3",
+    "typescript": "^5"
+  }
+}

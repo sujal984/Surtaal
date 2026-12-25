@@ -1,0 +1,301 @@
+.along button.hymn-link{margin-bottom:12px;padding:10px 16px;font:20px Georgia;color:#fffdf2;background:#13574e;border-color:#15544f;border-radius:14px;gap:16px}
+.along button.hymn-link span{font:500 13px "DM Sans Variable";color:#f5e2ad}
+.along button.hymn-link:hover{background:#164b44}
+.along .mix-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: #fffcf6;
+  border: 1px solid #ded5c5;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px #43271320;
+  max-height: 38vh;
+  overflow: auto;
+}
+@media (min-width: 1000px) {
+  .along .mixer[open] .mix-controls {
+    position: absolute;
+    right: 12px;
+    top: 95%;
+    width: min(24vw, 335px);
+    z-index: 4;
+    max-height: 62vh;
+  }
+}
+@media (max-width: 700px) {
+  .along details[open] .mix-controls {
+    position: fixed;
+    z-index: 5;
+    inset: auto 0 0;
+    max-height: 30svh;
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+    border-radius: 16px 16px 0 0;
+  }
+}
+.along {
+  font-size: 14px;
+  background: #fffcf6;
+  border-bottom: 1px solid #dcd4c3;
+  padding: 14px 4%;
+  text-align: center;
+  position: relative;
+  .row,
+  .chapter,
+  .books {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .row + .row {
+    margin-top: 8px;
+  }
+  button,
+  select,
+  summary,
+  .file {
+    cursor: pointer;
+    font-size: 13px;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #dfd7c7;
+    border-radius: 9px;
+    padding: 5px 11px;
+    background: #fffdf8;
+  }
+  button:hover,
+  .file:hover,
+  summary:hover {
+    background: #f1e8d7;
+  }
+  button[data-on="true"] {
+    background: #10665b;
+  }
+  input[type="range"] {
+    vertical-align: middle;
+  }
+  input[aria-label="Timeline"] {
+    width: clamp(160px, 24vw, 500px);
+  }
+  .file {
+    position: relative;
+    overflow: hidden;
+    background: #f7ebd2;
+  }
+  .file input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .file:focus-within {
+    outline: 2px solid #996729;
+  }
+  .books {
+    align-items: stretch;
+    gap: 20px;
+    margin: 15px auto 4px;
+    max-width: 1160px;
+    max-height: 56vh;
+    overflow: auto;
+  }
+  .books > div {
+    width: 31%;
+    background: #f4efe5;
+    border-radius: 16px;
+    padding: 8px;
+    overflow: hidden;
+  }
+  .books > div > button:first-child {
+    width: 100%;
+    overflow-wrap: anywhere;
+    flex-direction: column;
+    background: transparent;
+    border: none;
+  }
+  .books button:first-child:hover b {
+    color: #11685d;
+  }
+  .books b,
+  .chapter b {
+    font: 22px Georgia;
+  }
+  .books small {
+    font-size: 13px;
+    color: #675942;
+  }
+  .books svg {
+    width: 100%;
+    border-radius: 10px;
+  }
+  .player {
+    margin: auto;
+    max-width: 1320px;
+  }
+  .chapter {
+    margin: 10px auto;
+    gap: 24px;
+  }
+  .chapter svg {
+    width: min(36%, 360px);
+    border-radius: 14px;
+  }
+  .chapter > div {
+    max-width: 55%;
+    text-align: left;
+  }
+  .chapter p {
+    font-size: 16px;
+    margin: 7px auto 13px;
+  }
+  .chapter button {
+    margin: 1px 3px 1px 0;
+  }
+  .player details {
+    margin: 5px auto;
+  }
+  .player .row details {
+    margin: 0;
+  }
+  [role="status"] {
+    font-weight: 600;
+    color: #10665b;
+  }
+  .editor {
+    margin: auto;
+    max-width: 600px;
+    text-align: left;
+  }
+  .editor label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 8px 0;
+  }
+  .editor input {
+    width: 70%;
+  }
+  .editor svg {
+    display: block;
+    width: 240px;
+    margin: 10px auto;
+  }
+  b {
+    overflow-wrap: anywhere;
+  }
+}
+.along-duo {
+  text-align: center;
+  font-size: 12px;
+}
+@media (max-width: 700px) {
+  .along button.hymn-link{margin-bottom:12px;padding:10px 16px;font:20px Georgia;color:#fffdf2;background:#13574e;border-color:#15544f;border-radius:14px;gap:16px}
+.along button.hymn-link span{font:500 13px "DM Sans Variable";color:#f5e2ad}
+.along button.hymn-link:hover{background:#164b44}
+.along .mix-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    background: #fffcf6;
+    border: 1px solid #ded5c5;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px #43271320;
+    max-height: 38vh;
+    overflow: auto;
+  }
+  @media (min-width: 1000px) {
+    .along .mixer[open] .mix-controls {
+      position: absolute;
+      right: 12px;
+      top: 95%;
+      width: min(24vw, 335px);
+      z-index: 4;
+      max-height: 62vh;
+    }
+  }
+  @media (max-width: 700px) {
+    .along details[open] .mix-controls {
+      position: fixed;
+      z-index: 5;
+      inset: auto 0 0;
+      max-height: 30svh;
+      padding-bottom: max(12px, env(safe-area-inset-bottom));
+      border-radius: 16px 16px 0 0;
+    }
+  }
+  .along {
+    padding: 8px 5px;
+    font-size: 12px;
+    .books {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      justify-content: flex-start;
+      padding: 0 6px;
+      gap: 8px;
+      scroll-snap-type: x mandatory;
+    }
+    .books > div {
+      min-width: 83%;
+      scroll-snap-align: center;
+    }
+    .row,
+    .chapter {
+      gap: 4px;
+    }
+    .chapter {
+      margin: 5px auto;
+    }
+    .chapter svg {
+      width: 96px;
+      align-self: flex-start;
+    }
+    .chapter > div {
+      max-width: 68%;
+    }
+    .chapter p {
+      font-size: 13px;
+      margin: 3px 0;
+    }
+    .chapter b {
+      font-size: 16px;
+    }
+    button,
+    summary,
+    .file,
+    select {
+      min-height: 32px;
+      font-size: 12px;
+      padding: 4px 7px;
+    }
+    .player .row:first-of-type {
+      font-size: 11px;
+    }
+    .player .row:first-of-type button:nth-last-child(-n + 2) span {
+      display: none;
+    }
+    .player button[aria-label="Next item"]:after {
+      content: "›";
+      font-size: 20px;
+    }
+    .player button[aria-label="Previous item"]:after {
+      content: "‹";
+      font-size: 20px;
+    }
+    .player .row:first-of-type b {
+      max-width: 38%;
+    }
+    .row input[type="search"] {
+      max-width: 140px;
+    }
+  }
+}

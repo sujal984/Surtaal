@@ -1,0 +1,70 @@
+from playwright.sync_api import sync_playwright,expect
+import sys
+base=sys.argv[1] if len(sys.argv)>1 else "http://192.168.1.14:3000"
+with sync_playwright() as pw:
+ b=pw.chromium.launch()
+ page=b.new_page(has_touch=True,viewport={'width':390,'height':844})
+ page.set_default_timeout(8000)
+ errs=[]
+ page.on('pageerror',lambda ex:errs.append(str(ex)))
+ page.on('console',lambda m:print(m.text[:180]) if m.type=='error' else None)
+ def btn(name):return page.get_by_role('button',name=name,exact=True).first
+ def play(key):
+  page.keyboard.press(key)
+  page.wait_for_timeout(130)
+ def openstory(name):
+  page.goto(base+'/play/tabla#'+name,wait_until='networkidle')
+  page.locator('.chapter').wait_for()
+ for name,keys in [('train','jad'),('lights','ljf'),('bell','gak')]:
+  openstory(name)
+  btn("Restart").click()
+  if name=='train':
+   page.screenshot(path="docs/story-phone.png",full_page=True)
+   play('s')
+   expect(page.locator('.chapter b')).to_contain_text("1 / 3")
+   btn('Record').click()
+  for k in keys:play(k)
+  expect(page.locator('.chapter b')).to_have_text("The end")
+  if name=='train':
+   btn('Replay').click()
+   page.wait_for_timeout(1000)
+  btn('Restart').click()
+  for key in keys:
+   page.locator('section button[aria-label^="Tabla "][aria-label$=" '+key.upper()+'"]').first.tap()
+   page.wait_for_timeout(120)
+  expect(page.locator('.chapter b')).to_have_text("The end")
+  print(name,flush=True)
+ openstory('train')
+ btn('Restart').click()
+ btn("Instruments").click()
+ page.get_by_placeholder('Find an instrument').fill('piano')
+ page.keyboard.press("Enter")
+ page.locator('section[aria-label="Piano stage"]').wait_for()
+ for k in 'sak':play(k)
+ expect(page.locator('.chapter b')).to_have_text('The end')
+ btn('Library').click()
+ page.set_viewport_size({'width':1440,'height':920})
+ page.screenshot(path='docs/library.png',full_page=True)
+ page.locator('input[accept="audio/*"]').first.set_input_files('public/damru-hit.wav')
+ page.locator('.books b').first.click()
+ page.wait_for_timeout(500)
+ btn('Record').click()
+ play('a')
+ btn('Finish take').click()
+ btn('Layer').click()
+ play('d')
+ btn('Finish take').click()
+ expect(page.get_by_text("Tracks · 2")).to_be_visible()
+ page.get_by_text('Guide editor',exact=False).click()
+ btn('Mark with next stroke').click()
+ play('s')
+ btn('Save Guide').click()
+ page.get_by_label('Playing mode').select_option('Wait')
+ page.screenshot(path="docs/track.png",full_page=True)
+ page.reload(wait_until='networkidle')
+ btn('Play Along').click()
+ page.get_by_text("Continue · damru-hit.wav").click()
+ expect(page.get_by_text("Tracks · 2")).to_be_visible()
+ print('music and persistence',errs)
+ assert not errs
+ b.close()

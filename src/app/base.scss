@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+body,
+h2,
+h3 {
+  margin: 0;
+}
+body {
+  font:
+    15px "DM Sans Variable",
+    sans-serif;
+  background: #faf7f0;
+  color: #252823;
+}
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+  accent-color: #106859;
+}
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px;
+  min-height: 42px;
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 550;
+  transition:
+    background 0.15s,
+    box-shadow 0.15s;
+}
+button:hover {
+  background: #74644412;
+}
+button:disabled {
+  opacity: 0.35;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #be8634;
+  outline-offset: 2px;
+}
+button[data-on="true"] {
+  background: #11685d;
+  color: white;
+}
+input[type="range"] {
+  width: 100px;
+  height: 5px;
+  cursor: pointer;
+}
+select,
+input:not([type="checkbox"], [type="range"]) {
+  padding: 8px;
+  border: 1px solid #d5cfc1;
+  border-radius: 8px;
+  background: #fffdf8;
+  max-width: 65%;
+}
+kbd {
+  font: 600 13px "DM Sans Variable";
+  display: inline-grid;
+  place-items: center;
+  border-radius: 6px;
+  border: 1px solid #d9d3c7;
+  background: #fffdf7;
+  box-shadow: 0 2px #dfd8ca;
+  color: #514b40;
+  width: 25px;
+  height: 24px;
+}
+svg {
+  flex-shrink: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-still="false"] .string {
+    animation: pluck 0.05s linear 6 alternate;
+  }
+  [data-still="false"] .wobble {
+    animation: rock 0.1s ease-in-out 3 alternate;
+  }
+}
+@keyframes pluck {
+  from {
+    transform: translateY(-3px);
+  }
+  to {
+    transform: translateY(3px);
+  }
+}
+@keyframes rock {
+  from {
+    transform: rotate(-3deg);
+  }
+  to {
+    transform: rotate(3deg);
+  }
+}
+.three-view {
+  position: absolute;
+  inset: 0 11%;
+  display: grid;
+  justify-items: center;
+  grid-template-rows: minmax(0, 1fr) auto;
+  font-size: 12px;
+  text-align: center;
+  color: #665433;
+}
+.three-view canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+  filter: drop-shadow(0 13px 8px #4e2b1226);
+}
+.three-view button {
+  font-size: 12px;
+  color: #146058;
+}
+@media (max-width: 650px) {
+  .three-view {
+    inset: 0 2%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-still="false"] .twist {
+    transform-origin: 500px 225px;
+    animation: twist 0.33s ease-out;
+  }
+
+  [data-still="false"] .beadContact {
+    animation: hit 0.23s ease-out both;
+  }
+}
+.beadContact {
+  opacity: 0;
+}
+@keyframes twist {
+  0% {
+    transform: rotate(-6deg);
+  }
+  32% {
+    transform: rotate(6deg);
+  }
+  72% {
+    transform: rotate(-2deg);
+  }
+}
+
+@keyframes hit {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

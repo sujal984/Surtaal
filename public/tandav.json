@@ -1,0 +1,7571 @@
+{
+ "source": "Sound original instrumental. Automated pitch and attack estimates. Reading times and tempo labels are approximate. No vocal syllable alignment.",
+ "textSource": "https://sa.wikisource.org/w/index.php?oldid=418608",
+ "sections": [
+  {
+   "verseNumber": 0,
+   "title": "Invocation",
+   "sanskritLyrics": "",
+   "transliteration": "",
+   "lines": [],
+   "start": 0,
+   "end": 8,
+   "bpm": 75,
+   "melodyNotes": [
+    {
+     "at": 0.2,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.12,
+     "velocity": 0.038,
+     "beat": 0.25,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.32,
+     "midi": 69,
+     "note": "A4",
+     "sargam": "Pa",
+     "duration": 0.6,
+     "velocity": 0.043,
+     "beat": 0.4,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.92,
+     "midi": 66,
+     "note": "F#4",
+     "sargam": "Ga",
+     "duration": 0.56,
+     "velocity": 0.031,
+     "beat": 1.15,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.58,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 5.78,
+     "velocity": 0.94,
+     "beat": 1.975,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.36,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.701,
+     "beat": 9.2,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.46,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.42,
+     "velocity": 0.467,
+     "beat": 9.325,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.185,
+     "beat": 0.231,
+     "stroke": "skin",
+     "velocity": 0.367
+    },
+    {
+     "at": 1.485,
+     "beat": 1.856,
+     "stroke": "skin",
+     "velocity": 0.62
+    },
+    {
+     "at": 1.625,
+     "beat": 2.031,
+     "stroke": "low",
+     "velocity": 0.434
+    },
+    {
+     "at": 1.805,
+     "beat": 2.256,
+     "stroke": "skin",
+     "velocity": 0.9
+    },
+    {
+     "at": 2.205,
+     "beat": 2.756,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.485,
+     "beat": 3.106,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.705,
+     "beat": 3.381,
+     "stroke": "skin",
+     "velocity": 0.499
+    },
+    {
+     "at": 2.845,
+     "beat": 3.556,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.965,
+     "beat": 3.706,
+     "stroke": "skin",
+     "velocity": 0.852
+    },
+    {
+     "at": 3.385,
+     "beat": 4.231,
+     "stroke": "bright",
+     "velocity": 0.81
+    },
+    {
+     "at": 3.525,
+     "beat": 4.406,
+     "stroke": "skin",
+     "velocity": 0.795
+    },
+    {
+     "at": 3.665,
+     "beat": 4.581,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.865,
+     "beat": 4.831,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.105,
+     "beat": 5.131,
+     "stroke": "low",
+     "velocity": 0.63
+    },
+    {
+     "at": 4.325,
+     "beat": 5.406,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.685,
+     "beat": 7.106,
+     "stroke": "skin",
+     "velocity": 0.621
+    },
+    {
+     "at": 5.925,
+     "beat": 7.406,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.285,
+     "beat": 7.856,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.845,
+     "beat": 8.556,
+     "stroke": "skin",
+     "velocity": 0.913
+    },
+    {
+     "at": 7.125,
+     "beat": 8.906,
+     "stroke": "low",
+     "velocity": 0.449
+    },
+    {
+     "at": 7.365,
+     "beat": 9.206,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.645,
+     "beat": 9.556,
+     "stroke": "skin",
+     "velocity": 0.859
+    },
+    {
+     "at": 7.765,
+     "beat": 9.706,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.905,
+     "beat": 9.881,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 1,
+   "title": "Verse 1",
+   "sanskritLyrics": "जटाऽटवीगलज्जलप्रवाहपावितस्थले गलेऽवलम्ब्य लम्बितां भुजङ्गतुङ्गमालिकाम्।\nडमड्डमड्डमड्डमन्निनादवड्डमर्वयं चकार चण्डताण्डवं तनोतु नः शिवः शिवम् ॥१॥",
+   "transliteration": "jaṭā'ṭavīgalajjalapravāhapāvitasthale gale'valambya lambitāṃ bhujaṅgatuṅgamālikām|\nḍamaḍḍamaḍḍamaḍḍamanninādavaḍḍamarvayaṃ cakāra caṇḍatāṇḍavaṃ tanotu naḥ śivaḥ śivam ||1||",
+   "lines": [
+    {
+     "text": "जटाऽटवीगलज्जलप्रवाहपावितस्थले गलेऽवलम्ब्य लम्बितां भुजङ्गतुङ्गमालिकाम्।",
+     "latin": "jaṭā'ṭavīgalajjalapravāhapāvitasthale gale'valambya lambitāṃ bhujaṅgatuṅgamālikām|"
+    },
+    {
+     "text": "डमड्डमड्डमड्डमन्निनादवड्डमर्वयं चकार चण्डताण्डवं तनोतु नः शिवः शिवम् ॥१॥",
+     "latin": "ḍamaḍḍamaḍḍamaḍḍamanninādavaḍḍamarvayaṃ cakāra caṇḍatāṇḍavaṃ tanotu naḥ śivaḥ śivam ||1||"
+    }
+   ],
+   "start": 8,
+   "end": 18,
+   "bpm": 112,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.26,
+     "velocity": 0.677,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.26,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 2.56,
+     "velocity": 1.0,
+     "beat": 0.485,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.82,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 5.264,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.1,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.14,
+     "velocity": 0.648,
+     "beat": 5.787,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.36,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 1.66,
+     "velocity": 1.0,
+     "beat": 6.272,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.02,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.12,
+     "velocity": 0.674,
+     "beat": 9.371,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.14,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.4,
+     "velocity": 0.455,
+     "beat": 9.595,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.54,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.46,
+     "velocity": 0.537,
+     "beat": 10.341,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.0,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.1,
+     "velocity": 0.452,
+     "beat": 11.2,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.1,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.12,
+     "velocity": 0.46,
+     "beat": 11.387,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.22,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.14,
+     "velocity": 0.641,
+     "beat": 11.611,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.36,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.12,
+     "velocity": 0.573,
+     "beat": 11.872,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.48,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.18,
+     "velocity": 0.894,
+     "beat": 12.096,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.66,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.12,
+     "velocity": 0.771,
+     "beat": 12.432,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.84,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.14,
+     "velocity": 0.917,
+     "beat": 12.768,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.98,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 0.1,
+     "velocity": 0.507,
+     "beat": 13.029,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.08,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.7,
+     "velocity": 0.901,
+     "beat": 13.216,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.78,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.2,
+     "velocity": 0.526,
+     "beat": 14.523,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.98,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.1,
+     "velocity": 0.502,
+     "beat": 14.896,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.08,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.284,
+     "beat": 15.083,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.34,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.52,
+     "velocity": 0.749,
+     "beat": 15.568,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.08,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.12,
+     "velocity": 0.92,
+     "beat": 16.949,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.2,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.38,
+     "velocity": 0.558,
+     "beat": 17.173,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.58,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.14,
+     "velocity": 0.318,
+     "beat": 17.883,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.84,
+     "midi": 69,
+     "note": "A4",
+     "sargam": "Pa",
+     "duration": 0.16,
+     "velocity": 0.171,
+     "beat": 18.368,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.225,
+     "beat": 0.42,
+     "stroke": "skin",
+     "velocity": 0.792
+    },
+    {
+     "at": 0.905,
+     "beat": 1.689,
+     "stroke": "skin",
+     "velocity": 0.96
+    },
+    {
+     "at": 1.165,
+     "beat": 2.175,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.445,
+     "beat": 2.697,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.705,
+     "beat": 3.183,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.985,
+     "beat": 3.705,
+     "stroke": "bright",
+     "velocity": 0.476
+    },
+    {
+     "at": 2.245,
+     "beat": 4.191,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.785,
+     "beat": 5.199,
+     "stroke": "skin",
+     "velocity": 0.798
+    },
+    {
+     "at": 2.945,
+     "beat": 5.497,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.065,
+     "beat": 5.721,
+     "stroke": "skin",
+     "velocity": 0.861
+    },
+    {
+     "at": 3.305,
+     "beat": 6.169,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.205,
+     "beat": 7.849,
+     "stroke": "low",
+     "velocity": 0.699
+    },
+    {
+     "at": 4.485,
+     "beat": 8.372,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.745,
+     "beat": 8.857,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.025,
+     "beat": 9.38,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.545,
+     "beat": 10.351,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.745,
+     "beat": 10.724,
+     "stroke": "low",
+     "velocity": 0.61
+    },
+    {
+     "at": 6.085,
+     "beat": 11.359,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.245,
+     "beat": 11.657,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.365,
+     "beat": 11.881,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.645,
+     "beat": 12.404,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.725,
+     "beat": 14.42,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.245,
+     "beat": 15.391,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.545,
+     "beat": 15.951,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 8.825,
+     "beat": 16.473,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.365,
+     "beat": 17.481,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 9.485,
+     "beat": 17.705,
+     "stroke": "low",
+     "velocity": 0.989
+    },
+    {
+     "at": 9.725,
+     "beat": 18.153,
+     "stroke": "skin",
+     "velocity": 0.959
+    },
+    {
+     "at": 9.865,
+     "beat": 18.415,
+     "stroke": "skin",
+     "velocity": 0.843
+    }
+   ]
+  },
+  {
+   "verseNumber": 2,
+   "title": "Verse 2",
+   "sanskritLyrics": "जटाकटाहसम्भ्रमभ्रमन्निलिम्पनिर्झरीविलोलवीचिवल्लरीविराजमानमूर्द्धनि।\nधगद्धगद्धगज्ज्वलल्ललाटपट्टपावके किशोरचन्द्रशेखरे रतिः प्रतिक्षणं मम ॥२॥",
+   "transliteration": "jaṭākaṭāhasambhramabhramannilimpanirjharīvilolavīcivallarīvirājamānamūrddhani|\ndhagaddhagaddhagajjvalallalāṭapaṭṭapāvake kiśoracandraśekhare ratiḥ pratikṣaṇaṃ mama ||2||",
+   "lines": [
+    {
+     "text": "जटाकटाहसम्भ्रमभ्रमन्निलिम्पनिर्झरीविलोलवीचिवल्लरीविराजमानमूर्द्धनि।",
+     "latin": "jaṭākaṭāhasambhramabhramannilimpanirjharīvilolavīcivallarīvirājamānamūrddhani|"
+    },
+    {
+     "text": "धगद्धगद्धगज्ज्वलल्ललाटपट्टपावके किशोरचन्द्रशेखरे रतिः प्रतिक्षणं मम ॥२॥",
+     "latin": "dhagaddhagaddhagajjvalallalāṭapaṭṭapāvake kiśoracandraśekhare ratiḥ pratikṣaṇaṃ mama ||2||"
+    }
+   ],
+   "start": 18,
+   "end": 28,
+   "bpm": 112,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 69,
+     "note": "A4",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 0.09,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.12,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.12,
+     "velocity": 0.085,
+     "beat": 0.224,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.36,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.48,
+     "velocity": 0.346,
+     "beat": 0.672,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.9,
+     "midi": 52,
+     "note": "E3",
+     "sargam": "Re",
+     "duration": 0.14,
+     "velocity": 0.258,
+     "beat": 1.68,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.1,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.14,
+     "velocity": 0.527,
+     "beat": 2.053,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.24,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.34,
+     "velocity": 0.422,
+     "beat": 2.315,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.58,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.1,
+     "velocity": 0.088,
+     "beat": 2.949,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.7,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.32,
+     "velocity": 0.505,
+     "beat": 3.173,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.02,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.14,
+     "velocity": 0.711,
+     "beat": 3.771,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.16,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.16,
+     "velocity": 0.552,
+     "beat": 4.032,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.32,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.22,
+     "velocity": 0.707,
+     "beat": 4.331,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.54,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.38,
+     "velocity": 0.782,
+     "beat": 4.741,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.92,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.14,
+     "velocity": 0.513,
+     "beat": 5.451,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.14,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.14,
+     "velocity": 0.439,
+     "beat": 5.861,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.42,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.74,
+     "velocity": 1.0,
+     "beat": 6.384,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.16,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.12,
+     "velocity": 0.958,
+     "beat": 7.765,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.28,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 7.989,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.8,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.3,
+     "velocity": 1.0,
+     "beat": 8.96,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.1,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.22,
+     "velocity": 1.0,
+     "beat": 9.52,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.32,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.18,
+     "velocity": 1.0,
+     "beat": 9.931,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.5,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.12,
+     "velocity": 0.794,
+     "beat": 10.267,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.74,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 0.12,
+     "velocity": 0.52,
+     "beat": 10.715,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.86,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.82,
+     "velocity": 1.0,
+     "beat": 10.939,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.76,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.34,
+     "velocity": 0.844,
+     "beat": 12.619,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.1,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 13.253,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.38,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 13.776,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.82,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.2,
+     "velocity": 1.0,
+     "beat": 14.597,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.02,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.32,
+     "velocity": 0.927,
+     "beat": 14.971,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.42,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 15.717,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.7,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.52,
+     "velocity": 1.0,
+     "beat": 16.24,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.22,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.22,
+     "velocity": 1.0,
+     "beat": 17.211,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.44,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.36,
+     "velocity": 0.345,
+     "beat": 17.621,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.88,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.12,
+     "velocity": 1.0,
+     "beat": 18.443,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.385,
+     "beat": 0.719,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.925,
+     "beat": 1.727,
+     "stroke": "low",
+     "velocity": 0.977
+    },
+    {
+     "at": 1.165,
+     "beat": 2.175,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.445,
+     "beat": 2.697,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.725,
+     "beat": 3.22,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.125,
+     "beat": 3.967,
+     "stroke": "skin",
+     "velocity": 0.628
+    },
+    {
+     "at": 2.265,
+     "beat": 4.228,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.805,
+     "beat": 5.236,
+     "stroke": "low",
+     "velocity": 0.936
+    },
+    {
+     "at": 2.965,
+     "beat": 5.535,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.085,
+     "beat": 5.759,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.225,
+     "beat": 6.02,
+     "stroke": "low",
+     "velocity": 0.781
+    },
+    {
+     "at": 3.365,
+     "beat": 6.281,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.145,
+     "beat": 7.737,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.405,
+     "beat": 8.223,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.685,
+     "beat": 8.745,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.945,
+     "beat": 9.231,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.225,
+     "beat": 9.753,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.485,
+     "beat": 10.239,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.785,
+     "beat": 10.799,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.325,
+     "beat": 11.807,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.565,
+     "beat": 12.255,
+     "stroke": "skin",
+     "velocity": 0.952
+    },
+    {
+     "at": 6.825,
+     "beat": 12.74,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.105,
+     "beat": 13.263,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.385,
+     "beat": 13.785,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.625,
+     "beat": 14.233,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.905,
+     "beat": 14.756,
+     "stroke": "skin",
+     "velocity": 0.84
+    },
+    {
+     "at": 8.165,
+     "beat": 15.241,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.345,
+     "beat": 15.577,
+     "stroke": "low",
+     "velocity": 0.644
+    },
+    {
+     "at": 8.485,
+     "beat": 15.839,
+     "stroke": "low",
+     "velocity": 0.863
+    },
+    {
+     "at": 8.705,
+     "beat": 16.249,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 9.005,
+     "beat": 16.809,
+     "stroke": "skin",
+     "velocity": 0.786
+    },
+    {
+     "at": 9.265,
+     "beat": 17.295,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.645,
+     "beat": 18.004,
+     "stroke": "low",
+     "velocity": 0.551
+    },
+    {
+     "at": 9.805,
+     "beat": 18.303,
+     "stroke": "bright",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 3,
+   "title": "Verse 3",
+   "sanskritLyrics": "धराधरेन्द्रनन्दिनीविलासबन्धुबन्धुरस्फुरद्दिगन्तसन्ततिप्रमोदमानमानसे।\nकृपाकटाक्षधोरणीनिरुद्धदुर्धरापदि क्वचिद्दिगम्बरे मनो विनोदमेतु वस्तुनि ॥३॥",
+   "transliteration": "dharādharendranandinīvilāsabandhubandhurasphuraddigantasantatipramodamānamānase|\nkṛpākaṭākṣadhoraṇīniruddhadurdharāpadi kvaciddigambare mano vinodametu vastuni ||3||",
+   "lines": [
+    {
+     "text": "धराधरेन्द्रनन्दिनीविलासबन्धुबन्धुरस्फुरद्दिगन्तसन्ततिप्रमोदमानमानसे।",
+     "latin": "dharādharendranandinīvilāsabandhubandhurasphuraddigantasantatipramodamānamānase|"
+    },
+    {
+     "text": "कृपाकटाक्षधोरणीनिरुद्धदुर्धरापदि क्वचिद्दिगम्बरे मनो विनोदमेतु वस्तुनि ॥३॥",
+     "latin": "kṛpākaṭākṣadhoraṇīniruddhadurdharāpadi kvaciddigambare mano vinodametu vastuni ||3||"
+    }
+   ],
+   "start": 28,
+   "end": 38,
+   "bpm": 112,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.12,
+     "velocity": 1.0,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.12,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.26,
+     "velocity": 1.0,
+     "beat": 0.224,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.38,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.22,
+     "velocity": 1.0,
+     "beat": 0.709,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.6,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 1.12,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.04,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 1.941,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.44,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 1.8,
+     "velocity": 1.0,
+     "beat": 2.688,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.34,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.22,
+     "velocity": 0.373,
+     "beat": 6.235,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.7,
+     "midi": 69,
+     "note": "A4",
+     "sargam": "Pa",
+     "duration": 0.46,
+     "velocity": 1.0,
+     "beat": 6.907,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.16,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 7.765,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.6,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 2.64,
+     "velocity": 1.0,
+     "beat": 8.587,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.24,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.2,
+     "velocity": 1.0,
+     "beat": 13.515,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.58,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 2.42,
+     "velocity": 1.0,
+     "beat": 14.149,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.105,
+     "beat": 0.196,
+     "stroke": "skin",
+     "velocity": 0.767
+    },
+    {
+     "at": 0.385,
+     "beat": 0.719,
+     "stroke": "low",
+     "velocity": 0.706
+    },
+    {
+     "at": 0.625,
+     "beat": 1.167,
+     "stroke": "skin",
+     "velocity": 0.97
+    },
+    {
+     "at": 0.885,
+     "beat": 1.652,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.165,
+     "beat": 2.175,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.445,
+     "beat": 2.697,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.965,
+     "beat": 3.668,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.105,
+     "beat": 3.929,
+     "stroke": "low",
+     "velocity": 0.524
+    },
+    {
+     "at": 2.525,
+     "beat": 4.713,
+     "stroke": "skin",
+     "velocity": 0.723
+    },
+    {
+     "at": 2.805,
+     "beat": 5.236,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.065,
+     "beat": 5.721,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 3.205,
+     "beat": 5.983,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.345,
+     "beat": 6.244,
+     "stroke": "skin",
+     "velocity": 0.95
+    },
+    {
+     "at": 3.605,
+     "beat": 6.729,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 3.925,
+     "beat": 7.327,
+     "stroke": "low",
+     "velocity": 0.613
+    },
+    {
+     "at": 4.145,
+     "beat": 7.737,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.565,
+     "beat": 8.521,
+     "stroke": "low",
+     "velocity": 0.719
+    },
+    {
+     "at": 4.725,
+     "beat": 8.82,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.985,
+     "beat": 9.305,
+     "stroke": "bright",
+     "velocity": 0.9
+    },
+    {
+     "at": 5.245,
+     "beat": 9.791,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.545,
+     "beat": 10.351,
+     "stroke": "skin",
+     "velocity": 0.652
+    },
+    {
+     "at": 5.805,
+     "beat": 10.836,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.325,
+     "beat": 11.807,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.905,
+     "beat": 12.889,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.065,
+     "beat": 13.188,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.245,
+     "beat": 13.524,
+     "stroke": "skin",
+     "velocity": 0.833
+    },
+    {
+     "at": 7.405,
+     "beat": 13.823,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.965,
+     "beat": 14.868,
+     "stroke": "skin",
+     "velocity": 0.845
+    },
+    {
+     "at": 8.245,
+     "beat": 15.391,
+     "stroke": "skin",
+     "velocity": 0.857
+    },
+    {
+     "at": 8.485,
+     "beat": 15.839,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.785,
+     "beat": 16.399,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 9.065,
+     "beat": 16.921,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 9.605,
+     "beat": 17.929,
+     "stroke": "skin",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 4,
+   "title": "Verse 4",
+   "sanskritLyrics": "जटाभुजङ्गपिङ्गलस्फुरत्फणामणिप्रभाकदम्बकुङ्कुमद्रवप्रलिप्तदिग्वधूमुखे।\nमदान्धसिन्धुरासुरत्वगुत्तरीयमेदुरे मनो विनोदमद्भुतं बिभर्तु भूतभर्तरि ॥४॥",
+   "transliteration": "jaṭābhujaṅgapiṅgalasphuratphaṇāmaṇiprabhākadambakuṅkumadravapraliptadigvadhūmukhe|\nmadāndhasindhurāsuratvaguttarīyamedure mano vinodamadbhutaṃ bibhartu bhūtabhartari ||4||",
+   "lines": [
+    {
+     "text": "जटाभुजङ्गपिङ्गलस्फुरत्फणामणिप्रभाकदम्बकुङ्कुमद्रवप्रलिप्तदिग्वधूमुखे।",
+     "latin": "jaṭābhujaṅgapiṅgalasphuratphaṇāmaṇiprabhākadambakuṅkumadravapraliptadigvadhūmukhe|"
+    },
+    {
+     "text": "मदान्धसिन्धुरासुरत्वगुत्तरीयमेदुरे मनो विनोदमद्भुतं बिभर्तु भूतभर्तरि ॥४॥",
+     "latin": "madāndhasindhurāsuratvaguttarīyamedure mano vinodamadbhutaṃ bibhartu bhūtabhartari ||4||"
+    }
+   ],
+   "start": 38,
+   "end": 48,
+   "bpm": 112,
+   "melodyNotes": [
+    {
+     "at": 0.04,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.14,
+     "velocity": 0.775,
+     "beat": 0.075,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.18,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 1.04,
+     "velocity": 1.0,
+     "beat": 0.336,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.28,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.32,
+     "velocity": 0.381,
+     "beat": 2.389,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.6,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.16,
+     "velocity": 0.96,
+     "beat": 2.987,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.9,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.2,
+     "velocity": 0.946,
+     "beat": 3.547,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.1,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.72,
+     "velocity": 1.0,
+     "beat": 3.92,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.9,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.613,
+     "beat": 5.413,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.0,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.486,
+     "beat": 5.6,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.1,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.56,
+     "velocity": 1.0,
+     "beat": 5.787,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.66,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.18,
+     "velocity": 1.0,
+     "beat": 6.832,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.84,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.22,
+     "velocity": 0.751,
+     "beat": 7.168,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.16,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.16,
+     "velocity": 1.0,
+     "beat": 7.765,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.32,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.2,
+     "velocity": 0.847,
+     "beat": 8.064,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.52,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.16,
+     "velocity": 1.0,
+     "beat": 8.437,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.68,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.1,
+     "velocity": 1.0,
+     "beat": 8.736,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.78,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.1,
+     "velocity": 1.0,
+     "beat": 8.923,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.88,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.14,
+     "velocity": 0.779,
+     "beat": 9.109,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.08,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.2,
+     "velocity": 0.659,
+     "beat": 9.483,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.28,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 1.26,
+     "velocity": 1.0,
+     "beat": 9.856,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.62,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.16,
+     "velocity": 0.742,
+     "beat": 12.357,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.78,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.14,
+     "velocity": 0.765,
+     "beat": 12.656,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.92,
+     "midi": 84,
+     "note": "C6",
+     "sargam": "ni",
+     "duration": 0.82,
+     "velocity": 1.0,
+     "beat": 12.917,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.74,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.451,
+     "beat": 14.448,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.84,
+     "midi": 84,
+     "note": "C6",
+     "sargam": "ni",
+     "duration": 0.22,
+     "velocity": 0.894,
+     "beat": 14.635,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.14,
+     "midi": 84,
+     "note": "C6",
+     "sargam": "ni",
+     "duration": 0.26,
+     "velocity": 0.801,
+     "beat": 15.195,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.48,
+     "midi": 84,
+     "note": "C6",
+     "sargam": "ni",
+     "duration": 0.2,
+     "velocity": 1.0,
+     "beat": 15.829,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.72,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.921,
+     "beat": 16.277,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.82,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.14,
+     "velocity": 0.322,
+     "beat": 16.464,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.04,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.18,
+     "velocity": 1.0,
+     "beat": 16.875,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.38,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.16,
+     "velocity": 0.422,
+     "beat": 17.509,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.6,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.4,
+     "velocity": 0.958,
+     "beat": 17.92,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.445,
+     "beat": 0.831,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.685,
+     "beat": 1.279,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.825,
+     "beat": 1.54,
+     "stroke": "skin",
+     "velocity": 0.968
+    },
+    {
+     "at": 0.945,
+     "beat": 1.764,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.085,
+     "beat": 2.025,
+     "stroke": "skin",
+     "velocity": 0.909
+    },
+    {
+     "at": 1.225,
+     "beat": 2.287,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.525,
+     "beat": 2.847,
+     "stroke": "low",
+     "velocity": 0.962
+    },
+    {
+     "at": 1.765,
+     "beat": 3.295,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.625,
+     "beat": 4.9,
+     "stroke": "bright",
+     "velocity": 0.974
+    },
+    {
+     "at": 2.885,
+     "beat": 5.385,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.485,
+     "beat": 6.505,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.025,
+     "beat": 7.513,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.105,
+     "beat": 9.529,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.465,
+     "beat": 10.201,
+     "stroke": "skin",
+     "velocity": 0.861
+    },
+    {
+     "at": 5.665,
+     "beat": 10.575,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.025,
+     "beat": 11.247,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.205,
+     "beat": 11.583,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.345,
+     "beat": 11.844,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.545,
+     "beat": 12.217,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.945,
+     "beat": 12.964,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.265,
+     "beat": 13.561,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.565,
+     "beat": 14.121,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.045,
+     "beat": 15.017,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.645,
+     "beat": 16.137,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.905,
+     "beat": 16.623,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.165,
+     "beat": 17.108,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.445,
+     "beat": 17.631,
+     "stroke": "skin",
+     "velocity": 0.861
+    },
+    {
+     "at": 9.725,
+     "beat": 18.153,
+     "stroke": "skin",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 5,
+   "title": "Verse 5",
+   "sanskritLyrics": "सहस्रलोचनप्रभृत्यशेषलेखशेखरप्रसूनधूलिधोरणीविधूसराङ्घ्रिपीठभूः।\nभुजङ्गराजमालया निबद्धजाटजूटकः श्रिये चिराय जायतां चकोरबन्धुशेखरः ॥५॥",
+   "transliteration": "sahasralocanaprabhṛtyaśeṣalekhaśekharaprasūnadhūlidhoraṇīvidhūsarāṅghripīṭhabhūḥ|\nbhujaṅgarājamālayā nibaddhajāṭajūṭakaḥ śriye cirāya jāyatāṃ cakorabandhuśekharaḥ ||5||",
+   "lines": [
+    {
+     "text": "सहस्रलोचनप्रभृत्यशेषलेखशेखरप्रसूनधूलिधोरणीविधूसराङ्घ्रिपीठभूः।",
+     "latin": "sahasralocanaprabhṛtyaśeṣalekhaśekharaprasūnadhūlidhoraṇīvidhūsarāṅghripīṭhabhūḥ|"
+    },
+    {
+     "text": "भुजङ्गराजमालया निबद्धजाटजूटकः श्रिये चिराय जायतां चकोरबन्धुशेखरः ॥५॥",
+     "latin": "bhujaṅgarājamālayā nibaddhajāṭajūṭakaḥ śriye cirāya jāyatāṃ cakorabandhuśekharaḥ ||5||"
+    }
+   ],
+   "start": 48,
+   "end": 58,
+   "bpm": 112,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.14,
+     "velocity": 0.834,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.32,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.22,
+     "velocity": 1.0,
+     "beat": 0.597,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.54,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.6,
+     "velocity": 1.0,
+     "beat": 1.008,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.14,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.26,
+     "velocity": 0.939,
+     "beat": 2.128,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.4,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.6,
+     "velocity": 1.0,
+     "beat": 2.613,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.0,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.3,
+     "velocity": 0.985,
+     "beat": 3.733,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.3,
+     "midi": 54,
+     "note": "F#3",
+     "sargam": "Ga",
+     "duration": 0.1,
+     "velocity": 0.232,
+     "beat": 4.293,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.46,
+     "midi": 48,
+     "note": "C3",
+     "sargam": "ni",
+     "duration": 0.1,
+     "velocity": 0.63,
+     "beat": 4.592,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.6,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.14,
+     "velocity": 0.095,
+     "beat": 4.853,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.78,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.26,
+     "velocity": 1.0,
+     "beat": 5.189,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.04,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.26,
+     "velocity": 1.0,
+     "beat": 5.675,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.3,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 6.16,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.64,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 6.795,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.04,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.2,
+     "velocity": 1.0,
+     "beat": 7.541,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.24,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 7.915,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.72,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.24,
+     "velocity": 0.214,
+     "beat": 8.811,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.96,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.18,
+     "velocity": 0.837,
+     "beat": 9.259,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.18,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.48,
+     "velocity": 1.0,
+     "beat": 9.669,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.66,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.18,
+     "velocity": 0.86,
+     "beat": 10.565,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.84,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.24,
+     "velocity": 1.0,
+     "beat": 10.901,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.08,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.58,
+     "velocity": 1.0,
+     "beat": 11.349,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.76,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.16,
+     "velocity": 0.188,
+     "beat": 12.619,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.02,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.26,
+     "velocity": 1.0,
+     "beat": 13.104,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.28,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 13.589,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.56,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.2,
+     "velocity": 0.963,
+     "beat": 14.112,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.76,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.32,
+     "velocity": 0.989,
+     "beat": 14.485,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.08,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 0.774,
+     "beat": 15.083,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.2,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.4,
+     "velocity": 0.92,
+     "beat": 15.307,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.6,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.56,
+     "velocity": 1.0,
+     "beat": 16.053,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.18,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.82,
+     "velocity": 1.0,
+     "beat": 17.136,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.005,
+     "beat": 0.009,
+     "stroke": "skin",
+     "velocity": 0.66
+    },
+    {
+     "at": 0.265,
+     "beat": 0.495,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.105,
+     "beat": 2.063,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.385,
+     "beat": 2.585,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.505,
+     "beat": 2.809,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.685,
+     "beat": 3.145,
+     "stroke": "skin",
+     "velocity": 0.884
+    },
+    {
+     "at": 1.925,
+     "beat": 3.593,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.225,
+     "beat": 4.153,
+     "stroke": "low",
+     "velocity": 0.88
+    },
+    {
+     "at": 2.465,
+     "beat": 4.601,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.745,
+     "beat": 5.124,
+     "stroke": "low",
+     "velocity": 0.724
+    },
+    {
+     "at": 3.045,
+     "beat": 5.684,
+     "stroke": "low",
+     "velocity": 0.684
+    },
+    {
+     "at": 3.305,
+     "beat": 6.169,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.565,
+     "beat": 6.655,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.845,
+     "beat": 7.177,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.125,
+     "beat": 7.7,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.665,
+     "beat": 8.708,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.925,
+     "beat": 9.193,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.245,
+     "beat": 9.791,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.385,
+     "beat": 10.052,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.805,
+     "beat": 10.836,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.065,
+     "beat": 11.321,
+     "stroke": "skin",
+     "velocity": 0.625
+    },
+    {
+     "at": 6.405,
+     "beat": 11.956,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.685,
+     "beat": 12.479,
+     "stroke": "low",
+     "velocity": 0.836
+    },
+    {
+     "at": 6.825,
+     "beat": 12.74,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.945,
+     "beat": 12.964,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.265,
+     "beat": 13.561,
+     "stroke": "skin",
+     "velocity": 0.711
+    },
+    {
+     "at": 7.565,
+     "beat": 14.121,
+     "stroke": "low",
+     "velocity": 0.617
+    },
+    {
+     "at": 7.805,
+     "beat": 14.569,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.065,
+     "beat": 15.055,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 8.645,
+     "beat": 16.137,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 9.045,
+     "beat": 16.884,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 9.205,
+     "beat": 17.183,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.485,
+     "beat": 17.705,
+     "stroke": "skin",
+     "velocity": 0.738
+    }
+   ]
+  },
+  {
+   "verseNumber": 6,
+   "title": "Verse 6",
+   "sanskritLyrics": "ललाटचत्वरज्वलद्धनञ्जयस्फुलिङ्गभानिपीतपञ्चसायकं नमन्निलिम्पनायकम्।\nसुधामयूखलेखया विराजमानशेखरं महः कपालि सम्पदे सरिज्जटालमस्तु नः ॥६॥",
+   "transliteration": "lalāṭacatvarajvaladdhanañjayasphuliṅgabhānipītapañcasāyakaṃ namannilimpanāyakam|\nsudhāmayūkhalekhayā virājamānaśekharaṃ mahaḥ kapāli sampade sarijjaṭālamastu naḥ ||6||",
+   "lines": [
+    {
+     "text": "ललाटचत्वरज्वलद्धनञ्जयस्फुलिङ्गभानिपीतपञ्चसायकं नमन्निलिम्पनायकम्।",
+     "latin": "lalāṭacatvarajvaladdhanañjayasphuliṅgabhānipītapañcasāyakaṃ namannilimpanāyakam|"
+    },
+    {
+     "text": "सुधामयूखलेखया विराजमानशेखरं महः कपालि सम्पदे सरिज्जटालमस्तु नः ॥६॥",
+     "latin": "sudhāmayūkhalekhayā virājamānaśekharaṃ mahaḥ kapāli sampade sarijjaṭālamastu naḥ ||6||"
+    }
+   ],
+   "start": 58,
+   "end": 68,
+   "bpm": 112,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.8,
+     "velocity": 1.0,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.8,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.38,
+     "velocity": 0.722,
+     "beat": 1.493,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.46,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.32,
+     "velocity": 0.939,
+     "beat": 2.725,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.78,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 1.92,
+     "velocity": 1.0,
+     "beat": 3.323,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.7,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.1,
+     "velocity": 0.738,
+     "beat": 6.907,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.86,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.3,
+     "velocity": 1.0,
+     "beat": 7.205,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.16,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.36,
+     "velocity": 0.726,
+     "beat": 7.765,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.52,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.28,
+     "velocity": 0.703,
+     "beat": 8.437,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.8,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.26,
+     "velocity": 0.856,
+     "beat": 8.96,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.06,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.56,
+     "velocity": 1.0,
+     "beat": 9.445,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.62,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 0.086,
+     "beat": 10.491,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.74,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.12,
+     "velocity": 0.106,
+     "beat": 10.715,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.94,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.26,
+     "velocity": 0.912,
+     "beat": 11.088,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.2,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.26,
+     "velocity": 0.999,
+     "beat": 11.573,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.46,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.24,
+     "velocity": 0.863,
+     "beat": 12.059,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.7,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.32,
+     "velocity": 0.95,
+     "beat": 12.507,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.08,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.48,
+     "velocity": 0.859,
+     "beat": 13.216,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.56,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 1.98,
+     "velocity": 1.0,
+     "beat": 14.112,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.6,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.2,
+     "velocity": 0.148,
+     "beat": 17.92,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.8,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.241,
+     "beat": 18.293,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.9,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.111,
+     "beat": 18.48,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.005,
+     "beat": 0.009,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 0.245,
+     "beat": 0.457,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.545,
+     "beat": 1.017,
+     "stroke": "skin",
+     "velocity": 0.746
+    },
+    {
+     "at": 0.805,
+     "beat": 1.503,
+     "stroke": "low",
+     "velocity": 0.861
+    },
+    {
+     "at": 0.945,
+     "beat": 1.764,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.085,
+     "beat": 2.025,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.205,
+     "beat": 2.249,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 1.325,
+     "beat": 2.473,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 1.765,
+     "beat": 3.295,
+     "stroke": "low",
+     "velocity": 0.701
+    },
+    {
+     "at": 2.205,
+     "beat": 4.116,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.505,
+     "beat": 4.676,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.065,
+     "beat": 5.721,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.605,
+     "beat": 6.729,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.905,
+     "beat": 7.289,
+     "stroke": "low",
+     "velocity": 0.63
+    },
+    {
+     "at": 4.185,
+     "beat": 7.812,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.525,
+     "beat": 8.447,
+     "stroke": "low",
+     "velocity": 0.672
+    },
+    {
+     "at": 4.745,
+     "beat": 8.857,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.065,
+     "beat": 9.455,
+     "stroke": "skin",
+     "velocity": 0.539
+    },
+    {
+     "at": 5.325,
+     "beat": 9.94,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.705,
+     "beat": 10.649,
+     "stroke": "low",
+     "velocity": 0.559
+    },
+    {
+     "at": 5.865,
+     "beat": 10.948,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.185,
+     "beat": 11.545,
+     "stroke": "low",
+     "velocity": 0.668
+    },
+    {
+     "at": 6.485,
+     "beat": 12.105,
+     "stroke": "low",
+     "velocity": 0.65
+    },
+    {
+     "at": 6.745,
+     "beat": 12.591,
+     "stroke": "low",
+     "velocity": 0.89
+    },
+    {
+     "at": 7.005,
+     "beat": 13.076,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.565,
+     "beat": 14.121,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.125,
+     "beat": 15.167,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.425,
+     "beat": 15.727,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.985,
+     "beat": 16.772,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.285,
+     "beat": 17.332,
+     "stroke": "skin",
+     "velocity": 0.509
+    },
+    {
+     "at": 9.525,
+     "beat": 17.78,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.805,
+     "beat": 18.303,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 7,
+   "title": "Verse 7",
+   "sanskritLyrics": "करालभालपट्टिकाधगद्धगद्धगज्ज्वलद्धनञ्जयाहुतीकृतप्रचण्डपञ्चसायके।\nधराधरेन्द्रनन्दिनीकुचाग्रचित्रपत्रकप्रकल्पनैकशिल्पिनि त्रिलोचने रतिर्मम ॥७॥",
+   "transliteration": "karālabhālapaṭṭikādhagaddhagaddhagajjvaladdhanañjayāhutīkṛtapracaṇḍapañcasāyake|\ndharādharendranandinīkucāgracitrapatrakaprakalpanaikaśilpini trilocane ratirmama ||7||",
+   "lines": [
+    {
+     "text": "करालभालपट्टिकाधगद्धगद्धगज्ज्वलद्धनञ्जयाहुतीकृतप्रचण्डपञ्चसायके।",
+     "latin": "karālabhālapaṭṭikādhagaddhagaddhagajjvaladdhanañjayāhutīkṛtapracaṇḍapañcasāyake|"
+    },
+    {
+     "text": "धराधरेन्द्रनन्दिनीकुचाग्रचित्रपत्रकप्रकल्पनैकशिल्पिनि त्रिलोचने रतिर्मम ॥७॥",
+     "latin": "dharādharendranandinīkucāgracitrapatrakaprakalpanaikaśilpini trilocane ratirmama ||7||"
+    }
+   ],
+   "start": 68,
+   "end": 77,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.16,
+     "velocity": 0.074,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.26,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 0.598,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.62,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.76,
+     "velocity": 1.0,
+     "beat": 1.426,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.38,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 0.891,
+     "beat": 3.174,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.76,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.72,
+     "velocity": 1.0,
+     "beat": 4.048,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.48,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.14,
+     "velocity": 0.734,
+     "beat": 5.704,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.7,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.28,
+     "velocity": 0.634,
+     "beat": 6.21,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.98,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 6.854,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.34,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.72,
+     "velocity": 1.0,
+     "beat": 7.682,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.14,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.14,
+     "velocity": 1.0,
+     "beat": 9.522,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.28,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.1,
+     "velocity": 0.987,
+     "beat": 9.844,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.38,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.2,
+     "velocity": 0.384,
+     "beat": 10.074,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.58,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 10.534,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.02,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 11.546,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.38,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 12.374,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.8,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 13.34,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.3,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.18,
+     "velocity": 0.171,
+     "beat": 14.49,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.48,
+     "midi": 48,
+     "note": "C3",
+     "sargam": "ni",
+     "duration": 0.14,
+     "velocity": 0.574,
+     "beat": 14.904,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.68,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 15.364,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.02,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.8,
+     "velocity": 0.768,
+     "beat": 16.146,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.82,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.5,
+     "velocity": 1.0,
+     "beat": 17.986,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.32,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.56,
+     "velocity": 1.0,
+     "beat": 19.136,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.085,
+     "beat": 0.196,
+     "stroke": "low",
+     "velocity": 0.787
+    },
+    {
+     "at": 0.205,
+     "beat": 0.471,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.605,
+     "beat": 1.392,
+     "stroke": "low",
+     "velocity": 0.822
+    },
+    {
+     "at": 0.825,
+     "beat": 1.898,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.985,
+     "beat": 2.265,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.385,
+     "beat": 3.186,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.585,
+     "beat": 3.646,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.765,
+     "beat": 4.06,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.425,
+     "beat": 5.577,
+     "stroke": "bright",
+     "velocity": 0.96
+    },
+    {
+     "at": 2.585,
+     "beat": 5.946,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.965,
+     "beat": 6.82,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.165,
+     "beat": 7.28,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.365,
+     "beat": 7.739,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.745,
+     "beat": 8.614,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.005,
+     "beat": 9.211,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.185,
+     "beat": 9.626,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.565,
+     "beat": 10.499,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.765,
+     "beat": 10.96,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.965,
+     "beat": 11.42,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.385,
+     "beat": 12.386,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.605,
+     "beat": 12.892,
+     "stroke": "skin",
+     "velocity": 0.944
+    },
+    {
+     "at": 5.745,
+     "beat": 13.214,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.885,
+     "beat": 13.536,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.325,
+     "beat": 14.548,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.565,
+     "beat": 15.099,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.725,
+     "beat": 15.468,
+     "stroke": "low",
+     "velocity": 0.719
+    },
+    {
+     "at": 6.985,
+     "beat": 16.066,
+     "stroke": "low",
+     "velocity": 0.885
+    },
+    {
+     "at": 7.265,
+     "beat": 16.71,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.425,
+     "beat": 17.077,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.825,
+     "beat": 17.998,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.265,
+     "beat": 19.01,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.945,
+     "beat": 20.574,
+     "stroke": "bright",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 8,
+   "title": "Verse 8",
+   "sanskritLyrics": "नवीनमेघमण्डलीनिरुद्धदुर्धरस्फुरत्कुहूनिशीथिनीतमःप्रबन्धबद्धकन्धरः।\nनिलिम्पनिर्झरीधरस्तनोतु कृत्तिसिन्धुरः कलानिधानबन्धुरः श्रियं जगद्धुरन्धरः ॥८॥",
+   "transliteration": "navīnameghamaṇḍalīniruddhadurdharasphuratkuhūniśīthinītamaḥprabandhabaddhakandharaḥ|\nnilimpanirjharīdharastanotu kṛttisindhuraḥ kalānidhānabandhuraḥ śriyaṃ jagaddhurandharaḥ ||8||",
+   "lines": [
+    {
+     "text": "नवीनमेघमण्डलीनिरुद्धदुर्धरस्फुरत्कुहूनिशीथिनीतमःप्रबन्धबद्धकन्धरः।",
+     "latin": "navīnameghamaṇḍalīniruddhadurdharasphuratkuhūniśīthinītamaḥprabandhabaddhakandharaḥ|"
+    },
+    {
+     "text": "निलिम्पनिर्झरीधरस्तनोतु कृत्तिसिन्धुरः कलानिधानबन्धुरः श्रियं जगद्धुरन्धरः ॥८॥",
+     "latin": "nilimpanirjharīdharastanotu kṛttisindhuraḥ kalānidhānabandhuraḥ śriyaṃ jagaddhurandharaḥ ||8||"
+    }
+   ],
+   "start": 77,
+   "end": 86,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.2,
+     "velocity": 1.0,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.2,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.22,
+     "velocity": 0.47,
+     "beat": 0.46,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.42,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.46,
+     "velocity": 1.0,
+     "beat": 0.966,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.96,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.66,
+     "velocity": 1.0,
+     "beat": 2.208,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.7,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 0.922,
+     "beat": 3.91,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.82,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.16,
+     "velocity": 0.995,
+     "beat": 4.186,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.98,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.12,
+     "velocity": 0.268,
+     "beat": 4.554,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.18,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 0.798,
+     "beat": 5.014,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.54,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 0.744,
+     "beat": 5.842,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.74,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.24,
+     "velocity": 0.757,
+     "beat": 6.302,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.98,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 6.854,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.42,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 7.866,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.18,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 9.614,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.56,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.8,
+     "velocity": 1.0,
+     "beat": 10.488,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.36,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 12.328,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.8,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.76,
+     "velocity": 1.0,
+     "beat": 13.34,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.64,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.14,
+     "velocity": 0.923,
+     "beat": 15.272,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.78,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 15.594,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.1,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 16.33,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.56,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.56,
+     "velocity": 1.0,
+     "beat": 17.388,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.12,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.14,
+     "velocity": 0.485,
+     "beat": 18.676,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.26,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 18.998,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.78,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.22,
+     "velocity": 0.854,
+     "beat": 20.194,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.105,
+     "beat": 0.242,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.505,
+     "beat": 1.161,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.745,
+     "beat": 1.714,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 0.905,
+     "beat": 2.082,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.565,
+     "beat": 3.599,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 1.745,
+     "beat": 4.014,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.145,
+     "beat": 4.933,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.365,
+     "beat": 5.439,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.525,
+     "beat": 5.808,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.945,
+     "beat": 6.774,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.185,
+     "beat": 7.326,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.325,
+     "beat": 7.648,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.485,
+     "beat": 8.015,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.745,
+     "beat": 8.614,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.905,
+     "beat": 8.982,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.125,
+     "beat": 9.488,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.545,
+     "beat": 10.454,
+     "stroke": "low",
+     "velocity": 0.761
+    },
+    {
+     "at": 4.805,
+     "beat": 11.052,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.965,
+     "beat": 11.42,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 5.385,
+     "beat": 12.386,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.805,
+     "beat": 13.352,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.265,
+     "beat": 14.41,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.645,
+     "beat": 15.283,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.945,
+     "beat": 15.974,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.345,
+     "beat": 16.893,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.485,
+     "beat": 17.215,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.165,
+     "beat": 18.78,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.665,
+     "beat": 19.93,
+     "stroke": "bright",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 9,
+   "title": "Verse 9",
+   "sanskritLyrics": "प्रफुल्लनीलपङ्कजप्रपञ्चकालिमप्रभाऽवलम्बिकण्ठकन्दलीरुचिप्रबद्धकन्धरम्।\nस्मरच्छिदं पुरच्छिदं भवच्छिदं मखच्छिदं गजच्छिदान्धकच्छिदं तमन्तकच्छिदं भजे ॥९॥",
+   "transliteration": "praphullanīlapaṅkajaprapañcakālimaprabhā'valambikaṇṭhakandalīruciprabaddhakandharam|\nsmaracchidaṃ puracchidaṃ bhavacchidaṃ makhacchidaṃ gajacchidāndhakacchidaṃ tamantakacchidaṃ bhaje ||9||",
+   "lines": [
+    {
+     "text": "प्रफुल्लनीलपङ्कजप्रपञ्चकालिमप्रभाऽवलम्बिकण्ठकन्दलीरुचिप्रबद्धकन्धरम्।",
+     "latin": "praphullanīlapaṅkajaprapañcakālimaprabhā'valambikaṇṭhakandalīruciprabaddhakandharam|"
+    },
+    {
+     "text": "स्मरच्छिदं पुरच्छिदं भवच्छिदं मखच्छिदं गजच्छिदान्धकच्छिदं तमन्तकच्छिदं भजे ॥९॥",
+     "latin": "smaracchidaṃ puracchidaṃ bhavacchidaṃ makhacchidaṃ gajacchidāndhakacchidaṃ tamantakacchidaṃ bhaje ||9||"
+    }
+   ],
+   "start": 86,
+   "end": 95,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.12,
+     "velocity": 0.53,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.12,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 0.276,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.52,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 1.196,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.86,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.712,
+     "beat": 1.978,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.96,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.5,
+     "velocity": 1.0,
+     "beat": 2.208,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.56,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.12,
+     "velocity": 0.131,
+     "beat": 3.588,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.68,
+     "midi": 48,
+     "note": "C3",
+     "sargam": "ni",
+     "duration": 0.1,
+     "velocity": 0.415,
+     "beat": 3.864,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.78,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.26,
+     "velocity": 1.0,
+     "beat": 4.094,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.12,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.42,
+     "velocity": 0.912,
+     "beat": 4.876,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.54,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.18,
+     "velocity": 0.685,
+     "beat": 5.842,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.72,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.24,
+     "velocity": 1.0,
+     "beat": 6.256,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.96,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 6.808,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.36,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.16,
+     "velocity": 0.825,
+     "beat": 7.728,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.52,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.58,
+     "velocity": 1.0,
+     "beat": 8.096,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.1,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.38,
+     "velocity": 0.871,
+     "beat": 9.43,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.48,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 0.944,
+     "beat": 10.304,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.92,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.7,
+     "velocity": 1.0,
+     "beat": 11.316,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.7,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.3,
+     "velocity": 0.942,
+     "beat": 13.11,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.0,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.306,
+     "beat": 13.8,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.12,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 14.076,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.56,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 15.088,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.92,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 15.916,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.36,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.72,
+     "velocity": 1.0,
+     "beat": 16.928,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.08,
+     "midi": 48,
+     "note": "C3",
+     "sargam": "ni",
+     "duration": 0.12,
+     "velocity": 0.46,
+     "beat": 18.584,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.2,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 18.86,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.58,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 19.734,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.065,
+     "beat": 0.149,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.485,
+     "beat": 1.115,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.885,
+     "beat": 2.036,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.225,
+     "beat": 2.818,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.565,
+     "beat": 3.599,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.705,
+     "beat": 3.921,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.125,
+     "beat": 4.888,
+     "stroke": "low",
+     "velocity": 0.799
+    },
+    {
+     "at": 2.565,
+     "beat": 5.899,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.965,
+     "beat": 6.82,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.145,
+     "beat": 7.233,
+     "stroke": "skin",
+     "velocity": 0.626
+    },
+    {
+     "at": 3.325,
+     "beat": 7.648,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.765,
+     "beat": 8.66,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.945,
+     "beat": 9.074,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.105,
+     "beat": 9.442,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.425,
+     "beat": 10.177,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.665,
+     "beat": 10.73,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.865,
+     "beat": 11.189,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.345,
+     "beat": 12.293,
+     "stroke": "low",
+     "velocity": 0.7
+    },
+    {
+     "at": 5.685,
+     "beat": 13.076,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.105,
+     "beat": 14.042,
+     "stroke": "skin",
+     "velocity": 0.852
+    },
+    {
+     "at": 6.485,
+     "beat": 14.915,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.905,
+     "beat": 15.882,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.125,
+     "beat": 16.387,
+     "stroke": "bright",
+     "velocity": 0.998
+    },
+    {
+     "at": 7.285,
+     "beat": 16.755,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.445,
+     "beat": 17.124,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.705,
+     "beat": 17.721,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.945,
+     "beat": 18.274,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.105,
+     "beat": 18.642,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.585,
+     "beat": 19.746,
+     "stroke": "low",
+     "velocity": 0.696
+    },
+    {
+     "at": 8.785,
+     "beat": 20.205,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.965,
+     "beat": 20.62,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 10,
+   "title": "Verse 10",
+   "sanskritLyrics": "अखर्वसर्वमङ्गलाकलाकदम्बमञ्जरीरसप्रवाहमाधुरीविजृम्भणामधुव्रतम्।\nस्मरान्तकं पुरान्तकं भवान्तकं मखान्तकं गजान्तकान्धकान्तकं तमन्तकान्तकं भजे ॥१०॥",
+   "transliteration": "akharvasarvamaṅgalākalākadambamañjarīrasapravāhamādhurīvijṛmbhaṇāmadhuvratam|\nsmarāntakaṃ purāntakaṃ bhavāntakaṃ makhāntakaṃ gajāntakāndhakāntakaṃ tamantakāntakaṃ bhaje ||10||",
+   "lines": [
+    {
+     "text": "अखर्वसर्वमङ्गलाकलाकदम्बमञ्जरीरसप्रवाहमाधुरीविजृम्भणामधुव्रतम्।",
+     "latin": "akharvasarvamaṅgalākalākadambamañjarīrasapravāhamādhurīvijṛmbhaṇāmadhuvratam|"
+    },
+    {
+     "text": "स्मरान्तकं पुरान्तकं भवान्तकं मखान्तकं गजान्तकान्धकान्तकं तमन्तकान्तकं भजे ॥१०॥",
+     "latin": "smarāntakaṃ purāntakaṃ bhavāntakaṃ makhāntakaṃ gajāntakāndhakāntakaṃ tamantakāntakaṃ bhaje ||10||"
+    }
+   ],
+   "start": 95,
+   "end": 104,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.38,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 0.874,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.76,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.54,
+     "velocity": 1.0,
+     "beat": 1.748,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.3,
+     "midi": 62,
+     "note": "D4",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.157,
+     "beat": 2.99,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.46,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.42,
+     "velocity": 0.834,
+     "beat": 3.358,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.88,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 4.324,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.3,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 5.29,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.72,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.2,
+     "velocity": 0.809,
+     "beat": 6.256,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.92,
+     "midi": 50,
+     "note": "D3",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 1.0,
+     "beat": 6.716,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.06,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.28,
+     "velocity": 0.853,
+     "beat": 7.038,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.52,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 8.096,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.92,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 9.016,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.3,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 9.89,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.62,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.634,
+     "beat": 10.626,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.72,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.32,
+     "velocity": 0.902,
+     "beat": 10.856,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.44,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 12.512,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.78,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.22,
+     "velocity": 0.808,
+     "beat": 13.294,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.0,
+     "midi": 50,
+     "note": "D3",
+     "sargam": "Sa",
+     "duration": 0.18,
+     "velocity": 1.0,
+     "beat": 13.8,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.18,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 14.214,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.58,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 15.134,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.94,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.76,
+     "velocity": 1.0,
+     "beat": 15.962,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.7,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.38,
+     "velocity": 0.78,
+     "beat": 17.71,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.08,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 18.584,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.48,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.5,
+     "velocity": 1.0,
+     "beat": 19.504,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.385,
+     "beat": 0.886,
+     "stroke": "skin",
+     "velocity": 0.924
+    },
+    {
+     "at": 0.585,
+     "beat": 1.346,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.765,
+     "beat": 1.76,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.965,
+     "beat": 2.22,
+     "stroke": "skin",
+     "velocity": 0.971
+    },
+    {
+     "at": 1.125,
+     "beat": 2.587,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.325,
+     "beat": 3.048,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.525,
+     "beat": 3.508,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.785,
+     "beat": 4.105,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.025,
+     "beat": 4.658,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.285,
+     "beat": 5.255,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.925,
+     "beat": 6.727,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 3.105,
+     "beat": 7.142,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.505,
+     "beat": 8.061,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.705,
+     "beat": 8.521,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.885,
+     "beat": 8.936,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.285,
+     "beat": 9.855,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.645,
+     "beat": 10.683,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.805,
+     "beat": 11.052,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.025,
+     "beat": 11.558,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.205,
+     "beat": 11.971,
+     "stroke": "bright",
+     "velocity": 0.927
+    },
+    {
+     "at": 5.325,
+     "beat": 12.248,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.805,
+     "beat": 13.352,
+     "stroke": "low",
+     "velocity": 0.829
+    },
+    {
+     "at": 6.005,
+     "beat": 13.811,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.185,
+     "beat": 14.226,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.585,
+     "beat": 15.146,
+     "stroke": "skin",
+     "velocity": 0.833
+    },
+    {
+     "at": 6.805,
+     "beat": 15.652,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.965,
+     "beat": 16.02,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.365,
+     "beat": 16.939,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.525,
+     "beat": 17.308,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.665,
+     "beat": 17.63,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.885,
+     "beat": 18.136,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.085,
+     "beat": 18.596,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.245,
+     "beat": 18.964,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.485,
+     "beat": 19.515,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 11,
+   "title": "Verse 11",
+   "sanskritLyrics": "जयत्वदभ्रविभ्रमभ्रमद्भुजङ्गमश्वसद्विनिर्गमत्क्रमस्फुरत्करालभालहव्यवाट्।\nधिमिद्धिमिद्धिमिद्ध्वनन्मृदङ्गतुङ्गमङ्गलध्वनिक्रमप्रवर्तितप्रचण्डताण्डवः शिवः ॥११॥",
+   "transliteration": "jayatvadabhravibhramabhramadbhujaṅgamaśvasadvinirgamatkramasphuratkarālabhālahavyavāṭ|\ndhimiddhimiddhimiddhvananmṛdaṅgatuṅgamaṅgaladhvanikramapravartitapracaṇḍatāṇḍavaḥ śivaḥ ||11||",
+   "lines": [
+    {
+     "text": "जयत्वदभ्रविभ्रमभ्रमद्भुजङ्गमश्वसद्विनिर्गमत्क्रमस्फुरत्करालभालहव्यवाट्।",
+     "latin": "jayatvadabhravibhramabhramadbhujaṅgamaśvasadvinirgamatkramasphuratkarālabhālahavyavāṭ|"
+    },
+    {
+     "text": "धिमिद्धिमिद्धिमिद्ध्वनन्मृदङ्गतुङ्गमङ्गलध्वनिक्रमप्रवर्तितप्रचण्डताण्डवः शिवः ॥११॥",
+     "latin": "dhimiddhimiddhimiddhvananmṛdaṅgatuṅgamaṅgaladhvanikramapravartitapracaṇḍatāṇḍavaḥ śivaḥ ||11||"
+    }
+   ],
+   "start": 104,
+   "end": 113,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.06,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.24,
+     "velocity": 0.793,
+     "beat": 0.138,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.3,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.34,
+     "velocity": 0.799,
+     "beat": 0.69,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.68,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 1.564,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.06,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.16,
+     "velocity": 0.817,
+     "beat": 2.438,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.36,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 3.128,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.76,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 0.591,
+     "beat": 4.048,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.88,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.32,
+     "velocity": 0.933,
+     "beat": 4.324,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.44,
+     "midi": 54,
+     "note": "F#3",
+     "sargam": "Ga",
+     "duration": 0.12,
+     "velocity": 0.461,
+     "beat": 5.612,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.56,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 5.888,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.9,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.22,
+     "velocity": 0.808,
+     "beat": 6.67,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.18,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.44,
+     "velocity": 0.991,
+     "beat": 7.314,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.62,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 8.326,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.0,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 9.2,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.5,
+     "midi": 63,
+     "note": "D#4",
+     "sargam": "re",
+     "duration": 0.14,
+     "velocity": 0.278,
+     "beat": 10.35,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.66,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.36,
+     "velocity": 0.67,
+     "beat": 10.718,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.02,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 11.546,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.4,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.38,
+     "velocity": 0.837,
+     "beat": 12.42,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.78,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.14,
+     "velocity": 0.931,
+     "beat": 13.294,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.0,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 1.0,
+     "beat": 13.8,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.12,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.4,
+     "velocity": 0.927,
+     "beat": 14.076,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.52,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.28,
+     "velocity": 0.899,
+     "beat": 14.996,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.86,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 0.912,
+     "beat": 15.778,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.26,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.28,
+     "velocity": 1.0,
+     "beat": 16.698,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.6,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 0.915,
+     "beat": 17.48,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.32,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.28,
+     "velocity": 0.652,
+     "beat": 19.136,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.6,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.26,
+     "velocity": 0.65,
+     "beat": 19.78,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.9,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.1,
+     "velocity": 0.818,
+     "beat": 20.47,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.085,
+     "beat": 0.196,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.265,
+     "beat": 0.61,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.685,
+     "beat": 1.576,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 0.865,
+     "beat": 1.989,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.025,
+     "beat": 2.358,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.405,
+     "beat": 3.232,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.605,
+     "beat": 3.692,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.785,
+     "beat": 4.105,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.945,
+     "beat": 4.474,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.105,
+     "beat": 4.842,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.325,
+     "beat": 5.348,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.485,
+     "beat": 5.715,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 2.905,
+     "beat": 6.682,
+     "stroke": "low",
+     "velocity": 0.804
+    },
+    {
+     "at": 3.125,
+     "beat": 7.188,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 3.285,
+     "beat": 7.555,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 3.665,
+     "beat": 8.43,
+     "stroke": "skin",
+     "velocity": 0.791
+    },
+    {
+     "at": 3.865,
+     "beat": 8.889,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.025,
+     "beat": 9.258,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 4.185,
+     "beat": 9.626,
+     "stroke": "skin",
+     "velocity": 0.807
+    },
+    {
+     "at": 4.405,
+     "beat": 10.132,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.545,
+     "beat": 10.454,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.685,
+     "beat": 10.776,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.065,
+     "beat": 11.649,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.205,
+     "beat": 11.971,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.385,
+     "beat": 12.386,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 5.985,
+     "beat": 13.765,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.165,
+     "beat": 14.18,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.525,
+     "beat": 15.008,
+     "stroke": "low",
+     "velocity": 0.977
+    },
+    {
+     "at": 6.705,
+     "beat": 15.421,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.845,
+     "beat": 15.743,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.245,
+     "beat": 16.664,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.425,
+     "beat": 17.077,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.545,
+     "beat": 17.354,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.925,
+     "beat": 18.227,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.305,
+     "beat": 19.102,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.805,
+     "beat": 20.252,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 12,
+   "title": "Verse 12",
+   "sanskritLyrics": "दृषद्विचित्रतल्पयोर्भुजङ्गमौक्तिकस्रजोर्गरिष्ठरत्नलोष्ठयोः सुहृद्विपक्षपक्षयोः।\nतृणारविन्दचक्षुषोः प्रजामहीमहेन्द्रयोः समप्रवृत्तिकः कदा सदाशिवं भजाम्यहम् ॥१२॥",
+   "transliteration": "dṛṣadvicitratalpayorbhujaṅgamauktikasrajorgariṣṭharatnaloṣṭhayoḥ suhṛdvipakṣapakṣayoḥ|\ntṛṇāravindacakṣuṣoḥ prajāmahīmahendrayoḥ samapravṛttikaḥ kadā sadāśivaṃ bhajāmyaham ||12||",
+   "lines": [
+    {
+     "text": "दृषद्विचित्रतल्पयोर्भुजङ्गमौक्तिकस्रजोर्गरिष्ठरत्नलोष्ठयोः सुहृद्विपक्षपक्षयोः।",
+     "latin": "dṛṣadvicitratalpayorbhujaṅgamauktikasrajorgariṣṭharatnaloṣṭhayoḥ suhṛdvipakṣapakṣayoḥ|"
+    },
+    {
+     "text": "तृणारविन्दचक्षुषोः प्रजामहीमहेन्द्रयोः समप्रवृत्तिकः कदा सदाशिवं भजाम्यहम् ॥१२॥",
+     "latin": "tṛṇāravindacakṣuṣoḥ prajāmahīmahendrayoḥ samapravṛttikaḥ kadā sadāśivaṃ bhajāmyaham ||12||"
+    }
+   ],
+   "start": 113,
+   "end": 122,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.34,
+     "velocity": 0.773,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.34,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.3,
+     "velocity": 1.0,
+     "beat": 0.782,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.64,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.22,
+     "velocity": 0.906,
+     "beat": 1.472,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.86,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.3,
+     "velocity": 1.0,
+     "beat": 1.978,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.3,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.14,
+     "velocity": 0.489,
+     "beat": 2.99,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.44,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.32,
+     "velocity": 0.791,
+     "beat": 3.312,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.76,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.3,
+     "velocity": 1.0,
+     "beat": 4.048,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.24,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.48,
+     "velocity": 1.0,
+     "beat": 5.152,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.84,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 6.532,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.28,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 7.544,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.62,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.48,
+     "velocity": 0.895,
+     "beat": 8.326,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.1,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 9.43,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.5,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.32,
+     "velocity": 0.747,
+     "beat": 10.35,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.08,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.1,
+     "velocity": 0.187,
+     "beat": 11.684,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.26,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 12.098,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.58,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.68,
+     "velocity": 1.0,
+     "beat": 12.834,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.26,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 14.398,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.62,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 15.226,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.04,
+     "midi": 63,
+     "note": "D#4",
+     "sargam": "re",
+     "duration": 0.1,
+     "velocity": 0.372,
+     "beat": 16.192,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.14,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.1,
+     "velocity": 0.283,
+     "beat": 16.422,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.24,
+     "midi": 63,
+     "note": "D#4",
+     "sargam": "re",
+     "duration": 0.1,
+     "velocity": 0.28,
+     "beat": 16.652,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.34,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 16.882,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.74,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.3,
+     "velocity": 1.0,
+     "beat": 17.802,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.12,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 18.676,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.48,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.1,
+     "velocity": 0.677,
+     "beat": 19.504,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.58,
+     "midi": 83,
+     "note": "B5",
+     "sargam": "Dha",
+     "duration": 0.12,
+     "velocity": 1.0,
+     "beat": 19.734,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.78,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.22,
+     "velocity": 0.732,
+     "beat": 20.194,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.005,
+     "beat": 0.011,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.345,
+     "beat": 0.793,
+     "stroke": "low",
+     "velocity": 0.841
+    },
+    {
+     "at": 0.565,
+     "beat": 1.299,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.725,
+     "beat": 1.668,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.865,
+     "beat": 1.989,
+     "stroke": "skin",
+     "velocity": 0.73
+    },
+    {
+     "at": 1.065,
+     "beat": 2.449,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.185,
+     "beat": 2.726,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 1.385,
+     "beat": 3.186,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.565,
+     "beat": 3.599,
+     "stroke": "skin",
+     "velocity": 0.724
+    },
+    {
+     "at": 1.745,
+     "beat": 4.014,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.145,
+     "beat": 4.933,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.745,
+     "beat": 6.314,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.925,
+     "beat": 6.727,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.285,
+     "beat": 7.555,
+     "stroke": "low",
+     "velocity": 0.956
+    },
+    {
+     "at": 3.505,
+     "beat": 8.061,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.665,
+     "beat": 8.43,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.065,
+     "beat": 9.349,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.425,
+     "beat": 10.177,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.605,
+     "beat": 10.592,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.805,
+     "beat": 11.052,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.965,
+     "beat": 11.42,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.205,
+     "beat": 11.971,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 5.585,
+     "beat": 12.846,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 5.925,
+     "beat": 13.627,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.285,
+     "beat": 14.455,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.685,
+     "beat": 15.376,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.065,
+     "beat": 16.249,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.225,
+     "beat": 16.618,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.405,
+     "beat": 17.032,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.565,
+     "beat": 17.399,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.745,
+     "beat": 17.814,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 7.905,
+     "beat": 18.182,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.085,
+     "beat": 18.596,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.665,
+     "beat": 19.93,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 8.825,
+     "beat": 20.298,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 13,
+   "title": "Verse 13",
+   "sanskritLyrics": "कदा निलिम्पनिर्झरीनिकुञ्जकोटरे वसन् विमुक्तदुर्मतिः सदा शिरःस्थमञ्जलिं वहन्।\nविमुक्तलोललोचनाललामभाललग्नकं शिवेति मन्त्रमुच्चरन् कदा सुखी भवाम्यहम् ॥१३॥",
+   "transliteration": "kadā nilimpanirjharīnikuñjakoṭare vasan vimuktadurmatiḥ sadā śiraḥsthamañjaliṃ vahan|\nvimuktalolalocanālalāmabhālalagnakaṃ śiveti mantramuccaran kadā sukhī bhavāmyaham ||13||",
+   "lines": [
+    {
+     "text": "कदा निलिम्पनिर्झरीनिकुञ्जकोटरे वसन् विमुक्तदुर्मतिः सदा शिरःस्थमञ्जलिं वहन्।",
+     "latin": "kadā nilimpanirjharīnikuñjakoṭare vasan vimuktadurmatiḥ sadā śiraḥsthamañjaliṃ vahan|"
+    },
+    {
+     "text": "विमुक्तलोललोचनाललामभाललग्नकं शिवेति मन्त्रमुच्चरन् कदा सुखी भवाम्यहम् ॥१३॥",
+     "latin": "vimuktalolalocanālalāmabhālalagnakaṃ śiveti mantramuccaran kadā sukhī bhavāmyaham ||13||"
+    }
+   ],
+   "start": 122,
+   "end": 131,
+   "bpm": 138,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.12,
+     "velocity": 0.579,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.12,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 0.276,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.54,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 1.242,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.94,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 2.162,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.3,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 2.99,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.78,
+     "midi": 64,
+     "note": "E4",
+     "sargam": "Re",
+     "duration": 0.16,
+     "velocity": 0.182,
+     "beat": 4.094,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.04,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.32,
+     "velocity": 0.903,
+     "beat": 4.692,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.36,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.74,
+     "velocity": 0.91,
+     "beat": 5.428,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.1,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 7.13,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.5,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.46,
+     "velocity": 1.0,
+     "beat": 8.05,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.98,
+     "midi": 63,
+     "note": "D#4",
+     "sargam": "re",
+     "duration": 0.12,
+     "velocity": 0.266,
+     "beat": 9.154,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.1,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.392,
+     "beat": 9.43,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.2,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 9.66,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.56,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 10.488,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.92,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.38,
+     "velocity": 1.0,
+     "beat": 11.316,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.52,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 12.696,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.94,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 0.958,
+     "beat": 13.662,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.28,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.44,
+     "velocity": 0.921,
+     "beat": 14.444,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.72,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 15.456,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.1,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.26,
+     "velocity": 0.844,
+     "beat": 16.33,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.4,
+     "midi": 64,
+     "note": "E4",
+     "sargam": "Re",
+     "duration": 0.18,
+     "velocity": 0.229,
+     "beat": 17.02,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.72,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.32,
+     "velocity": 1.0,
+     "beat": 17.756,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.06,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.28,
+     "velocity": 0.91,
+     "beat": 18.538,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.4,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 19.32,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.8,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.2,
+     "velocity": 1.0,
+     "beat": 20.24,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.185,
+     "beat": 0.426,
+     "stroke": "low",
+     "velocity": 0.796
+    },
+    {
+     "at": 0.365,
+     "beat": 0.839,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.545,
+     "beat": 1.254,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.905,
+     "beat": 2.082,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.145,
+     "beat": 2.633,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.285,
+     "beat": 2.955,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.445,
+     "beat": 3.324,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.625,
+     "beat": 3.737,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.945,
+     "beat": 4.474,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.385,
+     "beat": 5.486,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.745,
+     "beat": 6.314,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.945,
+     "beat": 6.774,
+     "stroke": "low",
+     "velocity": 0.676
+    },
+    {
+     "at": 3.125,
+     "beat": 7.188,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.505,
+     "beat": 8.061,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.885,
+     "beat": 8.936,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 4.185,
+     "beat": 9.626,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.365,
+     "beat": 10.039,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.545,
+     "beat": 10.454,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.885,
+     "beat": 11.236,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.445,
+     "beat": 12.524,
+     "stroke": "skin",
+     "velocity": 0.94
+    },
+    {
+     "at": 5.605,
+     "beat": 12.892,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.145,
+     "beat": 14.133,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.305,
+     "beat": 14.501,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.685,
+     "beat": 15.375,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 6.865,
+     "beat": 15.789,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.025,
+     "beat": 16.157,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.165,
+     "beat": 16.479,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.365,
+     "beat": 16.939,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.745,
+     "beat": 17.813,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.085,
+     "beat": 18.595,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.285,
+     "beat": 19.055,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 8.625,
+     "beat": 19.837,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 8.805,
+     "beat": 20.251,
+     "stroke": "skin",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 14,
+   "title": "Verse 14",
+   "sanskritLyrics": "निलिम्पनाथनागरीकदम्बमौलमल्लिकानिगुम्फनिर्भरक्षरन्मधूष्णिकामनोहरः।\nतनोतु नो मनोमुदं विनोदिनीमहर्निशं परश्रियः परं पदं तदङ्गजत्विषां चयः ॥१४॥",
+   "transliteration": "nilimpanāthanāgarīkadambamaulamallikānigumphanirbharakṣaranmadhūṣṇikāmanoharaḥ|\ntanotu no manomudaṃ vinodinīmaharniśaṃ paraśriyaḥ paraṃ padaṃ tadaṅgajatviṣāṃ cayaḥ ||14||",
+   "lines": [
+    {
+     "text": "निलिम्पनाथनागरीकदम्बमौलमल्लिकानिगुम्फनिर्भरक्षरन्मधूष्णिकामनोहरः।",
+     "latin": "nilimpanāthanāgarīkadambamaulamallikānigumphanirbharakṣaranmadhūṣṇikāmanoharaḥ|"
+    },
+    {
+     "text": "तनोतु नो मनोमुदं विनोदिनीमहर्निशं परश्रियः परं पदं तदङ्गजत्विषां चयः ॥१४॥",
+     "latin": "tanotu no manomudaṃ vinodinīmaharniśaṃ paraśriyaḥ paraṃ padaṃ tadaṅgajatviṣāṃ cayaḥ ||14||"
+    }
+   ],
+   "start": 131,
+   "end": 141,
+   "bpm": 144,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.12,
+     "velocity": 1.0,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.12,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 0.288,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.56,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.74,
+     "velocity": 1.0,
+     "beat": 1.344,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.3,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 3.12,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.66,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 3.984,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.06,
+     "midi": 63,
+     "note": "D#4",
+     "sargam": "re",
+     "duration": 0.1,
+     "velocity": 0.293,
+     "beat": 4.944,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.34,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 5.616,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.76,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 6.624,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.18,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 7.632,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.74,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 1.0,
+     "beat": 8.976,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.84,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.34,
+     "velocity": 0.762,
+     "beat": 9.216,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.26,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 10.224,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.6,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 0.789,
+     "beat": 11.04,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.0,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.3,
+     "velocity": 0.94,
+     "beat": 12.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.36,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.34,
+     "velocity": 0.793,
+     "beat": 12.864,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.9,
+     "midi": 64,
+     "note": "E4",
+     "sargam": "Re",
+     "duration": 0.1,
+     "velocity": 0.309,
+     "beat": 14.16,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.12,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.3,
+     "velocity": 0.964,
+     "beat": 14.688,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.44,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.7,
+     "velocity": 0.884,
+     "beat": 15.456,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.14,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.36,
+     "velocity": 1.0,
+     "beat": 17.136,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.5,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.54,
+     "velocity": 1.0,
+     "beat": 18.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.04,
+     "midi": 63,
+     "note": "D#4",
+     "sargam": "re",
+     "duration": 0.1,
+     "velocity": 0.301,
+     "beat": 19.296,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.14,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.1,
+     "velocity": 0.39,
+     "beat": 19.536,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.24,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.34,
+     "velocity": 0.822,
+     "beat": 19.776,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.58,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.4,
+     "velocity": 1.0,
+     "beat": 20.592,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.98,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 21.552,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.58,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.12,
+     "velocity": 1.0,
+     "beat": 22.992,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.7,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.3,
+     "velocity": 0.955,
+     "beat": 23.28,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.165,
+     "beat": 0.396,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.505,
+     "beat": 1.212,
+     "stroke": "skin",
+     "velocity": 0.726
+    },
+    {
+     "at": 0.745,
+     "beat": 1.788,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.285,
+     "beat": 3.084,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.665,
+     "beat": 3.996,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.065,
+     "beat": 4.956,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.225,
+     "beat": 5.34,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.385,
+     "beat": 5.724,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.545,
+     "beat": 6.108,
+     "stroke": "skin",
+     "velocity": 0.697
+    },
+    {
+     "at": 2.825,
+     "beat": 6.78,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.145,
+     "beat": 7.548,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.785,
+     "beat": 9.084,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 3.945,
+     "beat": 9.468,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.245,
+     "beat": 10.188,
+     "stroke": "low",
+     "velocity": 0.986
+    },
+    {
+     "at": 4.625,
+     "beat": 11.1,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.005,
+     "beat": 12.012,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 5.325,
+     "beat": 12.78,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.465,
+     "beat": 13.116,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.665,
+     "beat": 13.596,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.045,
+     "beat": 14.508,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.425,
+     "beat": 15.42,
+     "stroke": "low",
+     "velocity": 0.671
+    },
+    {
+     "at": 6.625,
+     "beat": 15.9,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.805,
+     "beat": 16.332,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 7.145,
+     "beat": 17.148,
+     "stroke": "low",
+     "velocity": 0.69
+    },
+    {
+     "at": 7.545,
+     "beat": 18.108,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 7.925,
+     "beat": 19.02,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.225,
+     "beat": 19.74,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.665,
+     "beat": 20.796,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.925,
+     "beat": 21.42,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.505,
+     "beat": 22.812,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 9.685,
+     "beat": 23.244,
+     "stroke": "bright",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 15,
+   "title": "Verse 15",
+   "sanskritLyrics": "प्रचण्डवाडवानलप्रभाशुभप्रचारणी महाष्टसिद्धिकामिनीजनाऽवहूतजल्पना।\nविमुक्तवामलोचनाविवाहकालिकध्वनिः शिवेति मन्त्रभूषणा जगज्जयाय जायताम् ॥१५॥",
+   "transliteration": "pracaṇḍavāḍavānalaprabhāśubhapracāraṇī mahāṣṭasiddhikāminījanā'vahūtajalpanā|\nvimuktavāmalocanāvivāhakālikadhvaniḥ śiveti mantrabhūṣaṇā jagajjayāya jāyatām ||15||",
+   "lines": [
+    {
+     "text": "प्रचण्डवाडवानलप्रभाशुभप्रचारणी महाष्टसिद्धिकामिनीजनाऽवहूतजल्पना।",
+     "latin": "pracaṇḍavāḍavānalaprabhāśubhapracāraṇī mahāṣṭasiddhikāminījanā'vahūtajalpanā|"
+    },
+    {
+     "text": "विमुक्तवामलोचनाविवाहकालिकध्वनिः शिवेति मन्त्रभूषणा जगज्जयाय जायताम् ॥१५॥",
+     "latin": "vimuktavāmalocanāvivāhakālikadhvaniḥ śiveti mantrabhūṣaṇā jagajjayāya jāyatām ||15||"
+    }
+   ],
+   "start": 141,
+   "end": 151,
+   "bpm": 144,
+   "melodyNotes": [
+    {
+     "at": 0.06,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.38,
+     "velocity": 0.863,
+     "beat": 0.144,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.44,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 0.847,
+     "beat": 1.056,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.84,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.38,
+     "velocity": 0.986,
+     "beat": 2.016,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.22,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.4,
+     "velocity": 0.884,
+     "beat": 2.928,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.98,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.34,
+     "velocity": 1.0,
+     "beat": 4.752,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.36,
+     "midi": 78,
+     "note": "F#5",
+     "sargam": "Ga",
+     "duration": 0.88,
+     "velocity": 1.0,
+     "beat": 5.664,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.24,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 7.776,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.68,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 1.46,
+     "velocity": 1.0,
+     "beat": 8.832,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.2,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.34,
+     "velocity": 0.813,
+     "beat": 12.48,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.54,
+     "midi": 84,
+     "note": "C6",
+     "sargam": "ni",
+     "duration": 0.24,
+     "velocity": 0.941,
+     "beat": 13.296,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.84,
+     "midi": 86,
+     "note": "D6",
+     "sargam": "Sa",
+     "duration": 0.22,
+     "velocity": 0.944,
+     "beat": 14.016,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.06,
+     "midi": 84,
+     "note": "C6",
+     "sargam": "ni",
+     "duration": 0.42,
+     "velocity": 1.0,
+     "beat": 14.544,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.48,
+     "midi": 82,
+     "note": "A#5",
+     "sargam": "dha",
+     "duration": 0.26,
+     "velocity": 0.873,
+     "beat": 15.552,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.74,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 0.46,
+     "velocity": 1.0,
+     "beat": 16.176,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.2,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.348,
+     "beat": 17.28,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.3,
+     "midi": 81,
+     "note": "A5",
+     "sargam": "Pa",
+     "duration": 2.5,
+     "velocity": 1.0,
+     "beat": 17.52,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.8,
+     "midi": 48,
+     "note": "C3",
+     "sargam": "ni",
+     "duration": 0.1,
+     "velocity": 0.338,
+     "beat": 23.52,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.9,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 0.1,
+     "velocity": 0.914,
+     "beat": 23.76,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.065,
+     "beat": 0.156,
+     "stroke": "low",
+     "velocity": 0.743
+    },
+    {
+     "at": 0.285,
+     "beat": 0.684,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 0.445,
+     "beat": 1.068,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 0.885,
+     "beat": 2.124,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.185,
+     "beat": 2.844,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.665,
+     "beat": 3.996,
+     "stroke": "skin",
+     "velocity": 1
+    },
+    {
+     "at": 1.805,
+     "beat": 4.332,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.925,
+     "beat": 4.62,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 2.565,
+     "beat": 6.156,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 2.725,
+     "beat": 6.54,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.245,
+     "beat": 7.788,
+     "stroke": "skin",
+     "velocity": 0.822
+    },
+    {
+     "at": 3.365,
+     "beat": 8.076,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.605,
+     "beat": 8.652,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.965,
+     "beat": 9.516,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.205,
+     "beat": 10.092,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 4.325,
+     "beat": 10.38,
+     "stroke": "bright",
+     "velocity": 0.842
+    },
+    {
+     "at": 4.805,
+     "beat": 11.532,
+     "stroke": "bright",
+     "velocity": 0.934
+    },
+    {
+     "at": 5.125,
+     "beat": 12.3,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.505,
+     "beat": 13.212,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.725,
+     "beat": 13.74,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 5.865,
+     "beat": 14.076,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.065,
+     "beat": 14.556,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.305,
+     "beat": 15.132,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.465,
+     "beat": 15.516,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.605,
+     "beat": 15.852,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 6.765,
+     "beat": 16.236,
+     "stroke": "bright",
+     "velocity": 0.843
+    },
+    {
+     "at": 6.925,
+     "beat": 16.62,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.825,
+     "beat": 23.58,
+     "stroke": "low",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 16,
+   "title": "Phalashruti 1",
+   "sanskritLyrics": "इमं हि नित्यमेवमुक्तमुत्तमोत्तमं स्तवं पठन्स्मरन्ब्रुवन्नरो विशुद्धिमेतिसन्ततम्।\nहरे गुरौ सुभक्तिमाशु याति नाऽन्यथा गतिं विमोहनं हि देहिनां सुशङ्करस्य चिन्तनम् ॥१६॥",
+   "transliteration": "imaṃ hi nityamevamuktamuttamottamaṃ stavaṃ paṭhansmaranbruvannaro viśuddhimetisantatam|\nhare gurau subhaktimāśu yāti nā'nyathā gatiṃ vimohanaṃ hi dehināṃ suśaṅkarasya cintanam ||16||",
+   "lines": [
+    {
+     "text": "इमं हि नित्यमेवमुक्तमुत्तमोत्तमं स्तवं पठन्स्मरन्ब्रुवन्नरो विशुद्धिमेतिसन्ततम्।",
+     "latin": "imaṃ hi nityamevamuktamuttamottamaṃ stavaṃ paṭhansmaranbruvannaro viśuddhimetisantatam|"
+    },
+    {
+     "text": "हरे गुरौ सुभक्तिमाशु याति नाऽन्यथा गतिं विमोहनं हि देहिनां सुशङ्करस्य चिन्तनम् ॥१६॥",
+     "latin": "hare gurau subhaktimāśu yāti nā'nyathā gatiṃ vimohanaṃ hi dehināṃ suśaṅkarasya cintanam ||16||"
+    }
+   ],
+   "start": 151,
+   "end": 163,
+   "bpm": 96,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 1.8,
+     "velocity": 1.0,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 1.86,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 0.62,
+     "velocity": 1.0,
+     "beat": 2.976,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.48,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.42,
+     "velocity": 0.875,
+     "beat": 3.968,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.9,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 0.86,
+     "velocity": 0.901,
+     "beat": 4.64,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.76,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.42,
+     "velocity": 0.836,
+     "beat": 6.016,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.22,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 1.74,
+     "velocity": 0.954,
+     "beat": 6.752,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.96,
+     "midi": 48,
+     "note": "C3",
+     "sargam": "ni",
+     "duration": 0.14,
+     "velocity": 0.44,
+     "beat": 9.536,
+     "lyricSyllable": null
+    },
+    {
+     "at": 6.1,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 1.88,
+     "velocity": 1.0,
+     "beat": 9.76,
+     "lyricSyllable": null
+    },
+    {
+     "at": 7.98,
+     "midi": 64,
+     "note": "E4",
+     "sargam": "Re",
+     "duration": 0.12,
+     "velocity": 0.314,
+     "beat": 12.768,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.1,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.6,
+     "velocity": 1.0,
+     "beat": 12.96,
+     "lyricSyllable": null
+    },
+    {
+     "at": 8.7,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.44,
+     "velocity": 1.0,
+     "beat": 13.92,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.14,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.74,
+     "velocity": 1.0,
+     "beat": 14.624,
+     "lyricSyllable": null
+    },
+    {
+     "at": 9.88,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.1,
+     "velocity": 0.492,
+     "beat": 15.808,
+     "lyricSyllable": null
+    },
+    {
+     "at": 10.04,
+     "midi": 79,
+     "note": "G5",
+     "sargam": "Ma",
+     "duration": 0.32,
+     "velocity": 0.909,
+     "beat": 16.064,
+     "lyricSyllable": null
+    },
+    {
+     "at": 10.42,
+     "midi": 77,
+     "note": "F5",
+     "sargam": "ga",
+     "duration": 0.24,
+     "velocity": 0.564,
+     "beat": 16.672,
+     "lyricSyllable": null
+    },
+    {
+     "at": 10.66,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 1.34,
+     "velocity": 1.0,
+     "beat": 17.056,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.605,
+     "beat": 0.968,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 1.165,
+     "beat": 1.864,
+     "stroke": "skin",
+     "velocity": 0.59
+    },
+    {
+     "at": 2.565,
+     "beat": 4.104,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.785,
+     "beat": 6.056,
+     "stroke": "skin",
+     "velocity": 0.736
+    },
+    {
+     "at": 4.065,
+     "beat": 6.504,
+     "stroke": "skin",
+     "velocity": 0.499
+    },
+    {
+     "at": 5.165,
+     "beat": 8.264,
+     "stroke": "skin",
+     "velocity": 0.45
+    },
+    {
+     "at": 5.305,
+     "beat": 8.488,
+     "stroke": "skin",
+     "velocity": 0.452
+    },
+    {
+     "at": 5.985,
+     "beat": 9.576,
+     "stroke": "low",
+     "velocity": 1
+    },
+    {
+     "at": 6.805,
+     "beat": 10.888,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 8.005,
+     "beat": 12.808,
+     "stroke": "skin",
+     "velocity": 0.768
+    },
+    {
+     "at": 8.345,
+     "beat": 13.352,
+     "stroke": "bright",
+     "velocity": 0.656
+    },
+    {
+     "at": 8.705,
+     "beat": 13.928,
+     "stroke": "skin",
+     "velocity": 0.792
+    },
+    {
+     "at": 8.825,
+     "beat": 14.12,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 9.985,
+     "beat": 15.976,
+     "stroke": "skin",
+     "velocity": 0.571
+    },
+    {
+     "at": 10.305,
+     "beat": 16.488,
+     "stroke": "bright",
+     "velocity": 1
+    }
+   ]
+  },
+  {
+   "verseNumber": 17,
+   "title": "Phalashruti 2",
+   "sanskritLyrics": "पूजावसानसमये दशवक्त्रगीतं यः शम्भुपूजनपरं पठति प्रदोषे।\nतस्य स्थिरां रथगजेन्द्रतुरङ्गयुक्तां लक्ष्मीं प्रसादसमये प्रददाति शम्भुः ॥",
+   "transliteration": "pūjāvasānasamaye daśavaktragītaṃ yaḥ śambhupūjanaparaṃ paṭhati pradoṣe|\ntasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pradadāti śambhuḥ ||",
+   "lines": [
+    {
+     "text": "पूजावसानसमये दशवक्त्रगीतं यः शम्भुपूजनपरं पठति प्रदोषे।",
+     "latin": "pūjāvasānasamaye daśavaktragītaṃ yaḥ śambhupūjanaparaṃ paṭhati pradoṣe|"
+    },
+    {
+     "text": "तस्य स्थिरां रथगजेन्द्रतुरङ्गयुक्तां लक्ष्मीं प्रसादसमये प्रददाति शम्भुः ॥",
+     "latin": "tasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pradadāti śambhuḥ ||"
+    }
+   ],
+   "start": 163,
+   "end": 176,
+   "bpm": 96,
+   "melodyNotes": [
+    {
+     "at": 0.0,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.18,
+     "velocity": 0.047,
+     "beat": 0.0,
+     "lyricSyllable": null
+    },
+    {
+     "at": 0.18,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 1.86,
+     "velocity": 0.817,
+     "beat": 0.288,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.04,
+     "midi": 73,
+     "note": "C#5",
+     "sargam": "Ni",
+     "duration": 0.14,
+     "velocity": 0.369,
+     "beat": 3.264,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.2,
+     "midi": 71,
+     "note": "B4",
+     "sargam": "Dha",
+     "duration": 0.4,
+     "velocity": 0.542,
+     "beat": 3.52,
+     "lyricSyllable": null
+    },
+    {
+     "at": 2.62,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.42,
+     "velocity": 0.711,
+     "beat": 4.192,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.06,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.54,
+     "velocity": 0.657,
+     "beat": 4.896,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.6,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 0.1,
+     "velocity": 0.146,
+     "beat": 5.76,
+     "lyricSyllable": null
+    },
+    {
+     "at": 3.7,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 1.16,
+     "velocity": 0.526,
+     "beat": 5.92,
+     "lyricSyllable": null
+    },
+    {
+     "at": 4.86,
+     "midi": 75,
+     "note": "D#5",
+     "sargam": "re",
+     "duration": 0.2,
+     "velocity": 0.224,
+     "beat": 7.776,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.06,
+     "midi": 76,
+     "note": "E5",
+     "sargam": "Re",
+     "duration": 0.14,
+     "velocity": 0.122,
+     "beat": 8.096,
+     "lyricSyllable": null
+    },
+    {
+     "at": 5.2,
+     "midi": 74,
+     "note": "D5",
+     "sargam": "Sa",
+     "duration": 5.22,
+     "velocity": 0.364,
+     "beat": 8.32,
+     "lyricSyllable": null
+    }
+   ],
+   "percussionPattern": [
+    {
+     "at": 0.205,
+     "beat": 0.328,
+     "stroke": "bright",
+     "velocity": 0.714
+    },
+    {
+     "at": 1.045,
+     "beat": 1.672,
+     "stroke": "bright",
+     "velocity": 1
+    },
+    {
+     "at": 3.065,
+     "beat": 4.904,
+     "stroke": "skin",
+     "velocity": 0.433
+    },
+    {
+     "at": 10.985,
+     "beat": 17.576,
+     "stroke": "low",
+     "velocity": 0.073
+    }
+   ]
+  }
+ ]
+}

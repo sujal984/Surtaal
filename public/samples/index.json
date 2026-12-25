@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "piano",
+    "key": 22,
+    "file": "piano-GPiano_sus_A#-1_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%23-1_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 58,
+    "file": "piano-GPiano_sus_A#2_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%232_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 70,
+    "file": "piano-GPiano_sus_A#3_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%233_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 82,
+    "file": "piano-GPiano_sus_A#4_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%234_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 33,
+    "file": "piano-GPiano_sus_A0_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A0_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 45,
+    "file": "piano-GPiano_sus_A1_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A1_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 93,
+    "file": "piano-GPiano_sus_A5_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A5_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 105,
+    "file": "piano-GPiano_sus_A6_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A6_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 24,
+    "file": "piano-GPiano_sus_C0_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C0_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 36,
+    "file": "piano-GPiano_sus_C1_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C1_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 48,
+    "file": "piano-GPiano_sus_C2_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C2_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 60,
+    "file": "piano-GPiano_sus_C3_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C3_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 72,
+    "file": "piano-GPiano_sus_C4_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C4_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 84,
+    "file": "piano-GPiano_sus_C5_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C5_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 96,
+    "file": "piano-GPiano_sus_C6_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C6_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 108,
+    "file": "piano-GPiano_sus_C7_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C7_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 30,
+    "file": "piano-GPiano_sus_F#0_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%230_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 42,
+    "file": "piano-GPiano_sus_F#1_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%231_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 54,
+    "file": "piano-GPiano_sus_F#2_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%232_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 66,
+    "file": "piano-GPiano_sus_F#3_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%233_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 78,
+    "file": "piano-GPiano_sus_F#4_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%234_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 90,
+    "file": "piano-GPiano_sus_F#5_v2_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%235_v2_rr1_Player.wav",
+    "layer": 2
+  },
+  {
+    "id": "piano",
+    "key": 22,
+    "file": "piano-GPiano_sus_A#-1_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%23-1_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 58,
+    "file": "piano-GPiano_sus_A#2_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%232_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 70,
+    "file": "piano-GPiano_sus_A#3_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%233_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 82,
+    "file": "piano-GPiano_sus_A#4_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A%234_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 33,
+    "file": "piano-GPiano_sus_A0_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A0_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 45,
+    "file": "piano-GPiano_sus_A1_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A1_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 93,
+    "file": "piano-GPiano_sus_A5_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A5_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 105,
+    "file": "piano-GPiano_sus_A6_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_A6_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 24,
+    "file": "piano-GPiano_sus_C0_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C0_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 36,
+    "file": "piano-GPiano_sus_C1_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C1_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 48,
+    "file": "piano-GPiano_sus_C2_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C2_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 60,
+    "file": "piano-GPiano_sus_C3_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C3_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 72,
+    "file": "piano-GPiano_sus_C4_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C4_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 84,
+    "file": "piano-GPiano_sus_C5_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C5_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 96,
+    "file": "piano-GPiano_sus_C6_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C6_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 108,
+    "file": "piano-GPiano_sus_C7_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_C7_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 30,
+    "file": "piano-GPiano_sus_F#0_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%230_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 42,
+    "file": "piano-GPiano_sus_F#1_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%231_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 54,
+    "file": "piano-GPiano_sus_F#2_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%232_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 66,
+    "file": "piano-GPiano_sus_F#3_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%233_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 78,
+    "file": "piano-GPiano_sus_F#4_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%234_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 90,
+    "file": "piano-GPiano_sus_F#5_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%235_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "piano",
+    "key": 102,
+    "file": "piano-GPiano_sus_F#6_v3_rr1_Player.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains/GPiano_sus_F%236_v3_rr1_Player.wav",
+    "layer": 3
+  },
+  {
+    "id": "violin",
+    "key": 57,
+    "file": "violin-LLVln_ArcoVib_A3_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A3_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 69,
+    "file": "violin-LLVln_ArcoVib_A4_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 81,
+    "file": "violin-LLVln_ArcoVib_A5_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A5_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 93,
+    "file": "violin-LLVln_ArcoVib_A6_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A6_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 60,
+    "file": "violin-LLVln_ArcoVib_C4_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 72,
+    "file": "violin-LLVln_ArcoVib_C5_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C5_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 84,
+    "file": "violin-LLVln_ArcoVib_C6_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C6_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 64,
+    "file": "violin-LLVln_ArcoVib_E4_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 76,
+    "file": "violin-LLVln_ArcoVib_E5_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E5_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 88,
+    "file": "violin-LLVln_ArcoVib_E6_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E6_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 55,
+    "file": "violin-LLVln_ArcoVib_G3_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G3_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 67,
+    "file": "violin-LLVln_ArcoVib_G4_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 79,
+    "file": "violin-LLVln_ArcoVib_G5_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G5_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "violin",
+    "key": 91,
+    "file": "violin-LLVln_ArcoVib_G6_p.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G6_p.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 72,
+    "file": "xylophone-Xylo_Medium_C4_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_C4_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 84,
+    "file": "xylophone-Xylo_Medium_C5_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_C5_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 96,
+    "file": "xylophone-Xylo_Medium_C6_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_C6_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 108,
+    "file": "xylophone-Xylo_Medium_C7_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_C7_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 67,
+    "file": "xylophone-Xylo_Medium_G3_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_G3_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 79,
+    "file": "xylophone-Xylo_Medium_G4_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_G4_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 91,
+    "file": "xylophone-Xylo_Medium_G5_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_G5_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "xylophone",
+    "key": 103,
+    "file": "xylophone-Xylo_Medium_G6_ff_01_far.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Xylophone/Medium%20Mallets/Xylo_Medium_G6_ff_01_far.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 59,
+    "file": "marimba-Marimba_hit_Outrigger_B2_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 83,
+    "file": "marimba-Marimba_hit_Outrigger_B4_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 48,
+    "file": "marimba-Marimba_hit_Outrigger_C2_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 72,
+    "file": "marimba-Marimba_hit_Outrigger_C4_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 96,
+    "file": "marimba-Marimba_hit_Outrigger_C6_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 41,
+    "file": "marimba-Marimba_hit_Outrigger_F1_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 65,
+    "file": "marimba-Marimba_hit_Outrigger_F3_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 89,
+    "file": "marimba-Marimba_hit_Outrigger_F5_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 55,
+    "file": "marimba-Marimba_hit_Outrigger_G2_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "marimba",
+    "key": 79,
+    "file": "marimba-Marimba_hit_Outrigger_G4_med_01.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 45,
+    "file": "harp-KSHarp_A2_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A2_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 69,
+    "file": "harp-KSHarp_A4_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A4_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 93,
+    "file": "harp-KSHarp_A6_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_A6_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 72,
+    "file": "harp-KSHarp_C5_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_C5_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 52,
+    "file": "harp-KSHarp_E3_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_E3_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 76,
+    "file": "harp-KSHarp_E5_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_E5_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 55,
+    "file": "harp-KSHarp_G3_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_G3_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "harp",
+    "key": 79,
+    "file": "harp-KSHarp_G5_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Composite%20Chordophones/Concert%20Harp/KSHarp_G5_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 69,
+    "file": "flute-LDFlute_susNV_A3_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 81,
+    "file": "flute-LDFlute_susNV_A4_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 93,
+    "file": "flute-LDFlute_susNV_A5_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A5_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 60,
+    "file": "flute-LDFlute_susNV_C3_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 72,
+    "file": "flute-LDFlute_susNV_C4_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 84,
+    "file": "flute-LDFlute_susNV_C5_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C5_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 96,
+    "file": "flute-LDFlute_susNV_C6_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C6_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 64,
+    "file": "flute-LDFlute_susNV_E3_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 76,
+    "file": "flute-LDFlute_susNV_E4_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "flute",
+    "key": 88,
+    "file": "flute-LDFlute_susNV_E5_v1_1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E5_v1_1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 57,
+    "file": "organ-NT5_Man3Quiet_A2_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_A2_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 69,
+    "file": "organ-NT5_Man3Quiet_A3_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_A3_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 81,
+    "file": "organ-NT5_Man3Quiet_A4_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_A4_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 93,
+    "file": "organ-NT5_Man3Quiet_A5_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_A5_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 48,
+    "file": "organ-NT5_Man3Quiet_C2_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_C2_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 60,
+    "file": "organ-NT5_Man3Quiet_C3_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_C3_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 72,
+    "file": "organ-NT5_Man3Quiet_C4_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_C4_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 84,
+    "file": "organ-NT5_Man3Quiet_C5_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_C5_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 96,
+    "file": "organ-NT5_Man3Quiet_C6_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_C6_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 51,
+    "file": "organ-NT5_Man3Quiet_D#2_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_D%232_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 63,
+    "file": "organ-NT5_Man3Quiet_D#3_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_D%233_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 75,
+    "file": "organ-NT5_Man3Quiet_D#4_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_D%234_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 87,
+    "file": "organ-NT5_Man3Quiet_D#5_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_D%235_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 54,
+    "file": "organ-NT5_Man3Quiet_F#2_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_F%232_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 66,
+    "file": "organ-NT5_Man3Quiet_F#3_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_F%233_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 78,
+    "file": "organ-NT5_Man3Quiet_F#4_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_F%234_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "organ",
+    "key": 90,
+    "file": "organ-NT5_Man3Quiet_F#5_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ/Quiet/NT5_Man3Quiet_F%235_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 70,
+    "file": "kalimba-MBira3_pluck_Main_A#3_k18_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_A%233_k18_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 82,
+    "file": "kalimba-MBira3_pluck_Main_A#4_k2_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_A%234_k2_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 83,
+    "file": "kalimba-MBira3_pluck_Main_B4_k23_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_B4_k23_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 61,
+    "file": "kalimba-MBira3_pluck_Main_C#3_k16_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_C%233_k16_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 73,
+    "file": "kalimba-MBira3_pluck_Main_C#4_k5_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_C%234_k5_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 61,
+    "file": "kalimba-MBira3_pluck_Main_C#5_k24_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_C%235_k24_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 97,
+    "file": "kalimba-MBira3_pluck_Main_C#6_k27_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_C%236_k27_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 63,
+    "file": "kalimba-MBira3_pluck_Main_D#3_k7_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_D%233_k7_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 75,
+    "file": "kalimba-MBira3_pluck_Main_D#4_k20_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_D%234_k20_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 75,
+    "file": "kalimba-MBira3_pluck_Main_D#4_k4_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_D%234_k4_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 74,
+    "file": "kalimba-MBira3_pluck_Main_D4_k19_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_D4_k19_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 64,
+    "file": "kalimba-MBira3_pluck_Main_E5_k25_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_E5_k25_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 66,
+    "file": "kalimba-MBira3_pluck_Main_F#5_k1_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_F%235_k1_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 65,
+    "file": "kalimba-MBira3_pluck_Main_F3_k17_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_F3_k17_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 77,
+    "file": "kalimba-MBira3_pluck_Main_F4_k21_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_F4_k21_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 77,
+    "file": "kalimba-MBira3_pluck_Main_F4_k3_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_F4_k3_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 68,
+    "file": "kalimba-MBira3_pluck_Main_G#5_k26_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_G%235_k26_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 67,
+    "file": "kalimba-MBira3_pluck_Main_G3_k6_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_G3_k6_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kalimba",
+    "key": 79,
+    "file": "kalimba-MBira3_pluck_Main_G4_k22_50_100_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_G4_k22_50_100_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 0,
+    "file": "kit-BDrumNew_hit_v5_rr1_Sum.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v5_rr1_Sum.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 1,
+    "file": "kit-Snare2_HitSN_v5_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v5_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 2,
+    "file": "kit-Snare4_rimshot_v2_rr2_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%203/Snare4_rimshot_v2_rr2_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 3,
+    "file": "kit-Snare2_HitNS_v2_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitNS_v2_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 4,
+    "file": "kit-Snare3M_HitNS_v2_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitNS_v2_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 5,
+    "file": "kit-HiHat_HitC_v3_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitC_v3_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 6,
+    "file": "kit-HiHat_HitO_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitO_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 7,
+    "file": "kit-cymbal_crash1_ff2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Clash%20Cymbals%201/cymbal_crash1_ff2.wav",
+    "layer": 0
+  },
+  {
+    "id": "kit",
+    "key": 8,
+    "file": "kit-susCymb2_hit_bell_f1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Suspended%20Cymbal%202/susCymb2_hit_bell_f1.wav",
+    "layer": 0
+  },
+  {
+    "id": "cajon",
+    "key": 0,
+    "file": "cajon-Cajon_hit2_f_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit2_f_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "cajon",
+    "key": 1,
+    "file": "cajon-Cajon_hit1_fff_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit1_fff_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "cajon",
+    "key": 2,
+    "file": "cajon-Cajon_hit3_f_rr2.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit3_f_rr2.wav",
+    "layer": 0
+  },
+  {
+    "id": "cajon",
+    "key": 3,
+    "file": "cajon-Cajon_hit2_pp_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit2_pp_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "bongos",
+    "key": 0,
+    "file": "bongos-BongoL_Hit1_v3_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Bongos/BongoL_Hit1_v3_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "bongos",
+    "key": 1,
+    "file": "bongos-BongoL_HitMuted2_v3_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Bongos/BongoL_HitMuted2_v3_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "bongos",
+    "key": 2,
+    "file": "bongos-BongoH_Hit1_v3_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Bongos/BongoH_Hit1_v3_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "bongos",
+    "key": 3,
+    "file": "bongos-BongoH_HitMuted1_v3_rr1_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Bongos/BongoH_HitMuted1_v3_rr1_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "shaker",
+    "key": 0,
+    "file": "shaker-Mid_ShakerDouble_Down_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "shaker",
+    "key": 1,
+    "file": "shaker-Mid_ShakerDouble_Up_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Up_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "shaker",
+    "key": 2,
+    "file": "shaker-Mid_Shaker_Slap_rr1.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_Shaker_Slap_rr1.wav",
+    "layer": 0
+  },
+  {
+    "id": "tambourine",
+    "key": 0,
+    "file": "tambourine-Tamb2_Hit_v2_rr2_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Tambourine%202/Tamb2_Hit_v2_rr2_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "tambourine",
+    "key": 1,
+    "file": "tambourine-Tamb2_Shake_rr3_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Tambourine%202/Tamb2_Shake_rr3_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "tambourine",
+    "key": 2,
+    "file": "tambourine-Tamb2_Shake_rr4_Mid.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Tambourine%202/Tamb2_Shake_rr4_Mid.wav",
+    "layer": 0
+  },
+  {
+    "id": "congas",
+    "key": 0,
+    "file": "congas-Tumba_HitN_v2_rr1_Sum.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Conga/Tumba_HitN_v2_rr1_Sum.wav",
+    "layer": 0
+  },
+  {
+    "id": "congas",
+    "key": 1,
+    "file": "congas-Tumba_HitFM_v2_rr1_Sum.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Conga/Tumba_HitFM_v2_rr1_Sum.wav",
+    "layer": 0
+  },
+  {
+    "id": "congas",
+    "key": 2,
+    "file": "congas-Conga_HitN_v3_rr1_Sum.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Conga/Conga_HitN_v3_rr1_Sum.wav",
+    "layer": 0
+  },
+  {
+    "id": "congas",
+    "key": 3,
+    "file": "congas-Conga_HitFM_v1_rr1_Sum.mp3",
+    "source": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Conga/Conga_HitFM_v1_rr1_Sum.wav",
+    "layer": 0
+  }
+]
