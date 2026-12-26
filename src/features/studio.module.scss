@@ -447,31 +447,52 @@ $gold: #996729;
   padding: 6px;
   border-radius: 9px;
 }
-.library {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  > div {
-    position: relative;
-    background: #f6efe3;
-    border: 1px solid $line;
-    border-radius: 16px;
-    button:first-child {
-      width: 100%;
-      flex-direction: column;
-      padding: 26px 10px 12px;
-      svg:first-child {
-        width: 100%;
-        height: 90px;
-      }
-    }
-    button:last-child {
-      position: absolute;
-      right: 0;
-      top: 0;
-      color: $gold;
-    }
+
+.app dialog.picker {
+ width:min(676px,100%);
+ overflow:hidden;
+ >div{display:flex;flex-direction:column;padding:22px 24px 0;height:100%;min-height:0}
+ h2{color:#153e36;margin-bottom:14px}
+ .libraryTools label{
+   min-height:43px;border:1px solid #c9c2b5;background:#fffef9;border-radius:11px;
+   padding:0 13px;gap:9px;
+   &:focus-within{outline:2px solid #a67737;outline-offset:2px}
+   input{outline:0;border:0;background:transparent;min-width:0;padding:7px 0;font-size:16px}
+ }
+ nav{gap:4px;margin:13px 0 8px}
+ nav button{padding:0 11px;min-height:34px;border-radius:20px}
+ .searchStatus{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#62594f;margin:12px 0}
+ .library{
+   display:grid;align-content:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+   padding:6px 6px 22px;margin:0 -6px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
+   >div:not(.emptyLibrary){
+     position:relative;background:#f5efe3;border:1px solid $line;border-radius:14px;
+     &[data-active=true]{background:#e9f1e9;border-color:$teal}
+     &[data-cursor=true]{outline:2px solid $gold;outline-offset:2px}
+     >svg{position:absolute;top:11px;left:12px;color:$teal;pointer-events:none}
+     button:first-child{
+      display:flex;flex-direction:column;width:100%;height:100%;padding:22px 38px 13px 11px;
+      gap:2px;align-items:flex-start;text-align:left;font-size:14px;border-radius:13px;
+      >svg{width:calc(100% + 27px);height:88px;margin-bottom:6px}
+      small{font-size:12px;color:#685f52;font-weight:400}
+     }
+     button:not(:first-child){position:absolute;right:3px;top:2px;width:36px;min-height:36px;color:$gold;padding:0}
+     button:last-child{top:auto;bottom:10px;right:7px;border-radius:50%;background:#fffcf6;color:$teal;
+      &:hover,&[aria-pressed=true]{color:white;background:$teal}
+     }
+   }
+ }
+ .emptyLibrary{grid-column:1/-1;text-align:center;padding:40px 0;
+   button{background:$teal;color:white}
+ }
+ @media(max-width:570px){
+  >div{padding:12px 14px 0}
+  h2{font-size:27px;margin-bottom:8px}
+  nav button{padding:0 8px}
+  .library{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;
+   >div:not(.emptyLibrary) button:first-child{font-size:13px;>svg{height:72px}}
   }
+ }
 }
 .ripple {
   animation: ping 0.34s ease-out forwards;
@@ -864,4 +885,52 @@ $gold: #996729;
   .title button:first-child {
     max-width: 55vw;
   }
+}
+
+.options select{font:inherit;color:inherit;background:#fffdf7;border:1px solid $line;border-radius:8px;padding:6px;min-height:34px}
+
+.stage:has(:global(.key-viewport)){
+ .scene>button{display:none}
+ .titleRow>button{
+   display:flex;position:absolute;left:3%;border:1px solid $line;
+   border-radius:50%;width:35px;min-height:35px;padding:0;
+   &:last-child{left:auto;right:3%}
+ }
+ .scene{min-height:245px}
+}
+
+.app[data-focus-mode="true"]{
+ header{padding:4px 3%;min-height:48px}
+ header nav,.brand,footer,.bottom,.stage:has(:global(.key-viewport)) .deck{display:none}
+ header input[type=range]{display:block;width:clamp(60px,17vw,140px)}
+ header>div{flex:auto}
+ .stage{padding-block:6px}
+ .scene{max-height:unset}
+ :global(.key-viewport):has(:global(.key-row)){max-height:420px}
+ :global([data-takes]):not(:has([role=timer],[aria-expanded=true])){display:none}
+}
+@media(max-width:1100px){
+ .app header>div{gap:2px}
+ .app header input[type=range]{width:65px}
+}
+
+@media(max-width:365px){
+ .app header .brand{font-size:21px;margin-right:2px}
+ .app header>div button:not(.libraryButton){width:32px}
+}
+@media(max-width:650px) and (max-height:480px){
+ .app dialog.picker{
+   >div{overflow-y:auto;display:block}
+   .library{overflow:visible}
+ }
+}
+
+.libraryButton kbd{width:19px;height:20px;font-size:12px;box-shadow:none}
+@media(max-width:1230px){.libraryButton kbd{display:none}}
+@media(max-height:490px) and (orientation:landscape){
+ .app[data-focus-mode="true"] .stage:has(:global(.key-viewport)){
+   .titleRow,.hint{display:none}
+   .options{margin-top:0}
+   .scene{min-height:185px}
+ }
 }

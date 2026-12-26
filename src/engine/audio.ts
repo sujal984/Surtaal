@@ -68,7 +68,7 @@ const drums: Record<string, number[][]> = {
   ],
 };
 export const samples = new Map<string, AudioBuffer>();
-let ctx: AudioContext, master: GainNode;
+let ctx: AudioContext, master: GainNode, limiter: DynamicsCompressorNode;
 const voices = new Set<Voice>();
 export function expression(id: string, value: number) {
   voices.forEach((v) => {
@@ -110,12 +110,13 @@ export function context() {
   if (!ctx || ctx.state === "closed") {
     ctx = new AudioContext({ latencyHint: "interactive" });
     master = ctx.createGain();
-    const limit = ctx.createDynamicsCompressor();
+    const limit = limiter = ctx.createDynamicsCompressor();
     limit.threshold.value = -10;
     master.connect(limit).connect(ctx.destination);
   }
   return ctx;
 }
+export function mixOutput(){context();return limiter}
 export function output(){context();return master}
 let recorder: MediaStreamAudioDestinationNode | undefined;
 let recordingId = "";
@@ -160,6 +161,9 @@ function end(v: Voice,tail=.012) {
   v.g.gain.setTargetAtTime(0.0001, t, tail);
   v.nodes.forEach((n) => n.stop(t + tail*5));
   voices.delete(v);
+}
+export function stopOwner(owner:string){
+  voices.forEach(v=>{if(v.owner===owner)end(v)});
 }
 export function stopLayers() {
   voices.forEach((v) => {

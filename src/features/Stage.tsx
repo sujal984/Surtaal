@@ -34,7 +34,7 @@ const Viewer = dynamic(() => import("../instruments/Viewer"), {
   loading: () => <span>Preparing 3D…</span>,
 });
 type Props = {
-  tonic?:number;guide?: number;
+  guideMidi?:number;practice:boolean;tonic?:number;guide?: number;
   upcoming?: number;
   s: Spec;
   p: Settings;
@@ -56,7 +56,7 @@ function onset() {
 }
 type Mark = { n: number; i: number; pt: Point };
 type Contact = { i: number; origin: Point; owner: string; pitches?:number[];timer?:number };
-export default function Stage({tonic,
+export default function Stage({guideMidi,practice,tonic,
   guide,
   upcoming,
   s,
@@ -90,7 +90,8 @@ useDrone(drone&&!p.visual,sound.tonic,id==="tanpura"&&sound.voice===1,p.sounds.t
   const [marks, draw] = useState<Mark[]>([]),
     [held, hold] = useState<number[]>([]),
     [history, log] = useState<string[]>([]),
-    [oct, setOct] = useState(4),
+    [selectedOctave, setOct] = useState(4),
+    oct = practice && keysMode ? Math.max(1,selectedOctave) : selectedOctave,
     [zoom, setZoom] = useState(0),
     [level, setLevel] = useState(80),
     [pedal, setPedal] = useState(false),
@@ -131,6 +132,13 @@ useDrone(drone&&!p.visual,sound.tonic,id==="tanpura"&&sound.voice===1,p.sounds.t
       window.removeEventListener("halt", cancel);
     };
   }, [id]);
+  const classic=keysMode&&!three&&sound.method==="Classic"
+  const baseOct=classic?Math.max(0,Math.min(8-sound.span,oct-Math.floor((sound.span-1)/2))):oct
+  function keySettings(change:Partial<typeof sound>){
+    clear()
+    update({sounds:{...p.sounds,[id]:{...values(id,p.sounds[id]),...change}}})
+    refocus()
+  }
   const fav = p.favorites.includes(id);
   const names = zones.map((z, i) =>
     pitched && i <= 12 ? label(i, oct, p.sa) : z.name,
@@ -308,7 +316,7 @@ useDrone(drone&&!p.visual,sound.tonic,id==="tanpura"&&sound.voice===1,p.sounds.t
     );
     if (focus)
       window.dispatchEvent(
-        new CustomEvent("stroke", { detail: { i: action, time: t } }),
+        new CustomEvent("stroke", { detail: { i: action, time: t, repeat: step>0, pitch: keysMode?note:undefined, oct } }),
       );
   }
   function refocus(){root.current?.focus({preventScroll:true})}
@@ -439,7 +447,7 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
   }
   function shift(n: number) {
     clear();
-    setOct(Math.max(keysMode?0:3, Math.min(keysMode?7:5, oct + n)));
+    setOct(Math.max(keysMode&&(practice||classic&&sound.span>1)?1:keysMode?0:3, Math.min(keysMode?7:5, oct + n)));
   }
   function pedalChange(v: boolean) {
     setPedal(v);
@@ -497,16 +505,17 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
       )
         return;
       const target = document.activeElement;
+      const playingFromControl = target?.closest("aside,.tandav") && /^Key[A-Z]$/.test(e.code);
       if (
-        target?.matches("input,select,textarea,[contenteditable=true]") ||
+        (target?.matches("input,select,textarea,[contenteditable=true]") && !playingFromControl) ||
         (target?.tagName === "BUTTON" && ["Space", "Enter"].includes(e.code))
       )
         return;
       if (
-        target !== root.current &&
+        target !== root.current && !playingFromControl &&
         !(
           target?.tagName === "BUTTON" &&
-          (target.closest(".along") || target.closest("aside")) &&
+          (target.closest(".along") || target.closest("aside") || target.closest("[data-takes]")) &&
           !target.closest(".shelf")
         ) &&
         !(target?.tagName === "BUTTON" && root.current?.contains(target)) &&
@@ -596,7 +605,7 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
       tabIndex={0}
       aria-label={s.name + " stage"}
       className={css.stage}
-      data-focus={focus}
+      data-focus={focus} data-oct={oct}
       onFocus={select}
     >
       <div className={css.titleRow}>
@@ -641,7 +650,7 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
 <div className={css.hint} aria-live={p.announce ? "polite" : "off"}>
         {guide !== undefined ? (
           <strong>
-            {names[guide]} · {keys[guide]}
+            {guideMidi===undefined?names[guide]:noteName(guideMidi)}{guideMidi===undefined||guideMidi===(oct+1)*12+guide?" · "+keys[guide]:""}
           </strong>
         ) : history.length ? (
           <strong>{history[0]}</strong>
@@ -671,7 +680,7 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
 <button className="sound-preset" aria-label="Instrument sound" onClick={()=>{select();open("Settings")}}><SlidersHorizontal size={15}/>{colors[id][sound.voice]}</button>
 {(id==="tanpura"||id==="harmonium")&&<button data-on={drone} onClick={()=>{startClock();setDrone(!drone)}}>Drone · {pitchNames[sound.tonic]}</button>}
 {keysMode&&<button data-on={midiInput.connected} onClick={()=>{clear();startClock();void midiInput.connect()}}>{midiInput.message}</button>}
-<button data-on={clicks} aria-label="Metronome" onClick={()=>{startClock();click(!clicks)}}>{clicks?beat+"/"+sound.meter+" · ":""}{sound.bpm} BPM</button>
+{!practice&&<button data-on={clicks} aria-label="Metronome" onClick={()=>{startClock();click(!clicks)}}>{clicks?beat+"/"+sound.meter+" · ":""}{sound.bpm} BPM</button>}
           {duo && (
             <label>
               Level
@@ -684,11 +693,18 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
           )}
           {pitched && (
             <>
-              <button disabled={oct === (keysMode?0:3)} onClick={() => shift(-1)}>
+              {classic&&<select aria-label="Keyboard range" value={sound.span} onChange={e=>keySettings({span:Number(e.target.value)})}>
+                {[1,2,3,4,8].map(n=><option key={n} value={n}>{n===8?"88 keys":n+" octave"+(n===1?"":"s")}</option>)}
+              </select>}
+              {keysMode&&!three&&<select aria-label="Show on keys" value={sound.labels} onChange={e=>keySettings({labels:e.target.value as typeof sound.labels})}>
+                {["Western","Sargam","Shortcuts","Off"].map(n=><option key={n} value={n}>{n==="Western"?"Note names":n==="Off"?"No labels":n}</option>)}
+              </select>}
+              <button aria-label="Lower octave" disabled={oct <= (keysMode&&(practice||classic&&sound.span>1)?1:keysMode?0:3)} onClick={() => shift(-1)}>
                 −
               </button>
-              {keysMode&&oct===0?"A0":"C"+oct} – C{Math.min(8,oct+(keysMode&&!three?sound.method==="Dual row"?2:sound.method==="Classic"?sound.span:1:1))}
-              <button disabled={oct === (keysMode?7:5)} onClick={() => shift(1)}>
+              {keysMode&&baseOct===0?"A0":"C"+baseOct} – C{Math.min(8,baseOct+(keysMode&&!three?sound.method==="Dual row"?2:sound.method==="Classic"?sound.span:1:1))}
+              {classic&&sound.span>1&&<small> · {keys[0]} = C{oct}</small>}
+              <button aria-label="Higher octave" disabled={oct === (keysMode?7:5)} onClick={() => shift(1)}>
                 +
               </button>
             </>
@@ -764,7 +780,7 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
         </div>
       )}
       <div className={css.scene}>
-{keysMode&&!three&&<Keybed sound={sound} oct={oct} keys={keys} guide={guide} ghost={ghost} upcoming={upcoming} held={playingPitches} play={(k,n,y)=>{select();refocus();begin(k,n===12*(oct+2)?12:n%12,undefined,false,n,sound.velocity==="Touch height"?.4+y:1)}} release={finish} mirror={p.mirror}/>} 
+{keysMode&&!three&&<Keybed guideMidi={guideMidi} baseOct={baseOct} sound={sound} oct={oct} keys={keys} guide={guide} ghost={ghost} upcoming={upcoming} held={playingPitches} play={(k,n,y)=>{select();refocus();begin(k,n===12*(oct+2)?12:n%12,undefined,false,n,sound.velocity==="Touch height"?.4+y:1)}} release={finish} mirror={p.mirror}/>}
         {three && (
           <Viewer
             s={s}

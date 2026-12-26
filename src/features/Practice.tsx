@@ -1,70 +1,218 @@
 import { useState, useEffect, useRef } from "react";
-import type { Spec } from "../instruments/registry";
+import { noteName } from "./Keybed";
+import * as audio from "../engine/audio";
+import Guided, { Progress, type PracticeProps } from "./Guided";
 const cycles = [
   ["Dadra", 6, 3],
   ["Keharwa", 8, 4],
   ["Teentaal", 16, 4],
 ] as const;
-export default function Practice({ s }: { s: Spec }) {
-  const [cycle, setCycle] = useState(0),
-    [bpm, setBpm] = useState(90),
+export const practiceModes = {
+  "#practice": "Timing",
+  "#guided": "Guided exercises",
+  "#progress": "Progress",
+} as const;
+export type PracticeHash = keyof typeof practiceModes;
+export default function Practice({
+  tab,
+  onTab,
+  ...props
+}: PracticeProps & { tab: PracticeHash; onTab: (tab: PracticeHash) => void }) {
+  const mode = practiceModes[tab];
+  const [level, setLevel] = useState(0);
+  return (
+    <aside>
+      <div className="practice-switch">
+        {(Object.keys(practiceModes) as PracticeHash[]).map((n) => (
+          <button key={n} aria-pressed={tab === n} onClick={() => onTab(n)}>
+            {practiceModes[n]}
+          </button>
+        ))}
+      </div>
+      {mode === "Timing" ? (
+        <Timing {...props} />
+      ) : mode === "Progress" ? (
+        <Progress
+          {...props}
+          start={(n) => {
+            setLevel(n);
+            onTab("#guided");
+          }}
+        />
+      ) : (
+        <Guided {...props} level={level} setLevel={setLevel} />
+      )}
+    </aside>
+  );
+}
+function readTiming() {
+  const fallback = { cycle: 0, bpm: 90, tol: 120, intro: false };
+  try {
+    const v = JSON.parse(localStorage.getItem("surtaal-timing-v1") || "null");
+    if (
+      v &&
+      Number.isInteger(v.cycle) &&
+      cycles[v.cycle] &&
+      Number.isInteger(v.bpm) &&
+      v.bpm >= 40 &&
+      v.bpm <= 200 &&
+      [60, 120, 180].includes(v.tol) &&
+      typeof v.intro === "boolean"
+    )
+      return {
+        cycle: Number(v.cycle),
+        bpm: Number(v.bpm),
+        tol: Number(v.tol),
+        intro: Boolean(v.intro),
+      };
+  } catch {}
+  return fallback;
+}
+function Timing({ s, p, hint }: PracticeProps) {
+  const [initial] = useState(readTiming);
+  const taps = useRef<number[]>([]);
+  const visual = p.visual;
+  const [cycle, setCycle] = useState(initial.cycle),
+    [bpm, setBpm] = useState(initial.bpm),
     [running, setRunning] = useState(false),
     [beat, setBeat] = useState(0),
     [target, setTarget] = useState(-1),
-    [tol, setTol] = useState(120),
-    [intro, setIntro] = useState(false),
+    [tol, setTol] = useState(initial.tol),
+    [intro, setIntro] = useState(initial.intro),
     [result, setResult] = useState(""),
+    [hits, setHits] = useState(0),
     [miss, setMiss] = useState(0);
   const [, size, group] = cycles[cycle],
-    clock = useRef(0),
+    checked = useRef(-1),
     scored = useRef(-1),
     start = useRef(0);
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        "surtaal-timing-v1",
+        JSON.stringify({ cycle, bpm, tol, intro }),
+      );
+    } catch {}
+  }, [cycle, bpm, tol, intro]);
+  function tapTempo() {
+    const now = performance.now();
+    const last = taps.current.at(-1);
+    if (last === undefined || now - last > 1650) {
+      taps.current = [now];
+      setResult("Tap again to set tempo");
+      return;
+    }
+    if (now - last < 180) return;
+    const times = [...taps.current.slice(-4), now];
+    taps.current = times;
+    const pace = Math.max(
+      40,
+      Math.min(
+        200,
+        Math.round((60000 * (times.length - 1)) / (now - times[0])),
+      ),
+    );
+    setBpm(pace);
+    setResult("Tempo set · " + pace + " BPM");
+  }
   function reset() {
+    taps.current = [];
     setRunning(false);
     setBeat(0);
     setMiss(0);
+    setHits(0);
+    checked.current = -1;
     setResult("");
     start.current = 0;
     scored.current = -1;
   }
   useEffect(() => {
-    const period = 60000 / bpm;
-    if (running) clock.current = performance.now() - start.current * period;
-    let checked = start.current - 1;
-    const tick = setInterval(() => {
-      if (!running) return;
-      const time = performance.now() - clock.current;
-      const n = Math.floor(time / period);
-      start.current = n;
-      setBeat(n);
-      if (n >= 0 && time - n * period > tol && checked < n) {
-        if (scored.current < n) setMiss((v) => v + 1);
-        checked = n;
+    hint(target < 0 ? undefined : target);
+    return () => hint();
+  }, [target, hint]);
+  useEffect(() => {
+    const period = 60 / bpm;
+    const ctx = running ? audio.context() : null;
+    const origin = (ctx?.currentTime ?? 0) - start.current * period;
+    let next = Math.ceil(start.current);
+    const sources = new Set<OscillatorNode>();
+    function tick() {
+      if (!ctx || ctx.state !== "running") return;
+      const now = ctx.currentTime;
+      const pos = (now - origin) / period;
+      start.current = pos;
+      setBeat(Math.floor(pos + 1e-7));
+      const due = Math.floor(pos - Math.min(0.5, tol / 1000 / period));
+      if (due > checked.current) {
+        const count =
+          due -
+          checked.current -
+          Number(scored.current > checked.current && scored.current <= due);
+        if (count) setMiss((v) => v + count);
+        checked.current = due;
       }
-    }, 20);
+      next = Math.max(next, Math.ceil(pos - 0.05 / period));
+      while (origin + next * period <= now + 0.09) {
+        const beat = next++;
+        if (visual) continue;
+        const t = Math.max(now, origin + beat * period);
+        const osc = ctx.createOscillator(),
+          gain = ctx.createGain();
+        osc.frequency.value =
+          beat % size === 0 ? 1320 : beat % group === 0 ? 990 : 720;
+        gain.gain.setValueAtTime(0.16, t);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.055);
+        osc.connect(gain).connect(audio.output());
+        sources.add(osc);
+        osc.onended = () => sources.delete(osc);
+        osc.start(t);
+        osc.stop(t + 0.06);
+      }
+    }
+    tick();
+    const timer = ctx ? window.setInterval(tick, 16) : undefined;
     function strike(e: Event) {
-      const { i, time } = (e as CustomEvent).detail;
-      if (target !== -1 && target !== i) {
+      const { i, time, pitch, oct } = (e as CustomEvent).detail;
+      const expected = (oct + 1) * 12 + target;
+      if (
+        target !== -1 &&
+        (pitch === undefined ? target !== i : expected !== pitch)
+      ) {
         setResult(
           s.id === "tabla" && (target === 2 || target === 3) && i === 0
             ? "Add " + s.zones[target + 4].name
-            : "Try " + s.zones[target].name,
+            : "Try " +
+                (pitch === undefined
+                  ? s.zones[target].name
+                  : noteName(expected)),
         );
         return;
       }
       if (!running) {
-        setResult("Correct · " + s.zones[i].name);
+        setResult(
+          "Correct · " +
+            (pitch === undefined ? s.zones[i].name : noteName(pitch)),
+        );
         return;
       }
-      const n = Math.round((time - clock.current) / period);
+      if (!ctx) return;
+      tick();
+      const elapsed =
+        ctx.currentTime - origin - (performance.now() - time) / 1000;
+      const n = Math.round(elapsed / period);
       if (n < 0) return;
-      const d = Math.round(time - clock.current - n * period);
-      if (Math.abs(d) <= tol) scored.current = n;
+      const d = Math.round((elapsed - n * period) * 1000);
+      const ok = Math.abs(d) <= tol && n > checked.current;
+      if (ok) {
+        if (scored.current === n) return;
+        scored.current = n;
+        setHits((v) => v + 1);
+      }
       setResult(
-        (Math.abs(d) <= tol ? "✓ " : "") +
-          Math.abs(d) +
-          " ms " +
-          (d < 0 ? "early" : "late"),
+        (ok ? "✓ " : "") +
+          (d === 0
+            ? "On beat"
+            : Math.abs(d) + " ms " + (d < 0 ? "early" : "late")),
       );
     }
     function pause() {
@@ -73,13 +221,14 @@ export default function Practice({ s }: { s: Spec }) {
     window.addEventListener("stroke", strike);
     window.addEventListener("halt", pause);
     return () => {
-      clearInterval(tick);
+      clearInterval(timer);
+      for (const source of sources) source.stop();
       window.removeEventListener("stroke", strike);
       window.removeEventListener("halt", pause);
     };
-  }, [running, bpm, s, target, tol]);
+  }, [running, bpm, s, target, tol, visual, size, group]);
   return (
-    <aside>
+    <>
       <div>
         <select
           aria-label="Taal"
@@ -99,12 +248,20 @@ export default function Practice({ s }: { s: Spec }) {
           {bpm} BPM{" "}
           <input
             type="range"
+            aria-label="Practice tempo"
             min="40"
             max="200"
             value={bpm}
-            onChange={(e) => setBpm(+e.target.value)}
+            onChange={(e) => {
+              taps.current = [];
+              setResult("");
+              setBpm(+e.target.value);
+            }}
           />
         </label>
+        <button type="button" onClick={tapTempo}>
+          Tap tempo
+        </button>
         <select
           aria-label="Practice stroke"
           value={target}
@@ -113,16 +270,32 @@ export default function Practice({ s }: { s: Spec }) {
             setTarget(+e.target.value);
           }}
         >
-          <option value="-1">Any stroke</option>
+          <option value="-1">
+            {s.kind === "keys" ? "Any note" : "Any stroke"}
+          </option>
           {s.zones.map((z, i) => (
             <option key={i} value={i}>
-              Target · {z.name}
+              Target ·{" "}
+              {s.kind === "keys"
+                ? i === 12
+                  ? "Upper C"
+                  : z.name.slice(0, -1)
+                : z.name}
             </option>
           ))}
         </select>
         <button
           onClick={() => {
-            if (!running && intro && !start.current) start.current = -group;
+            if (!running) {
+              void audio
+                .context()
+                .resume()
+                .catch(() => {
+                  setRunning(false);
+                  setResult("Tap Start to enable audio");
+                });
+              if (!start.current) start.current = -(intro ? group : 0) - 0.1;
+            }
             setRunning(!running);
           }}
         >
@@ -132,8 +305,12 @@ export default function Practice({ s }: { s: Spec }) {
         <label>
           <input
             type="checkbox"
+            disabled={running}
             checked={intro}
-            onChange={() => setIntro(!intro)}
+            onChange={() => {
+              reset();
+              setIntro(!intro);
+            }}
           />{" "}
           Count-in
         </label>
@@ -143,7 +320,9 @@ export default function Practice({ s }: { s: Spec }) {
           onChange={(e) => setTol(+e.target.value)}
         >
           {[60, 120, 180].map((n) => (
-            <option key={n}> {n}</option>
+            <option key={n} value={n}>
+              ±{n}
+            </option>
           ))}
         </select>
         ms
@@ -153,7 +332,7 @@ export default function Practice({ s }: { s: Spec }) {
           <b
             key={i}
             style={{ marginLeft: i % group === 0 ? 7 : 0 }}
-            data-on={beat % size === i}
+            data-on={running && beat >= 0 && beat % size === i}
           >
             {i + 1}
             {i === 0 ? " ×" : i === size / 2 ? " ○" : ""}
@@ -162,11 +341,11 @@ export default function Practice({ s }: { s: Spec }) {
       </div>
       <small>
         × Sam · return　○ Khali · wave　
-        {beat < 0
-          ? "Count in " + -beat
+        {beat < 0 && intro
+          ? "Count in " + Math.min(group, -beat)
           : result || "Play at your own pace or start counting"}
-        　{miss} missed
+        　{hits} on beat · {miss} missed
       </small>
-    </aside>
+    </>
   );
 }

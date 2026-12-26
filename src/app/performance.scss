@@ -50,3 +50,22 @@ input.scroll-keys[type=range]{position:absolute;bottom:2px;left:16%;width:68%;he
  .guitar-chords{font-size:13px;button{padding:0 9px}output{font-size:13px}}
  .chord-pads{grid-template-columns:repeat(5,1fr)}
 }
+
+.key-viewport:has(.key-row){left:3%;right:3%;max-height:310px}
+.key-row button[data-midi]{
+ padding-bottom:12px;font-size:clamp(11px,1.14vw,16px);
+ &[data-black=true]{font-size:12px}
+ flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;
+ small{font:600 11px monospace;opacity:.78}
+ &[data-middle=true]{color:#07685c;font-weight:800}
+ &[data-on=true]{color:white}
+}
+.key-bed[data-full=true] .key-row button[data-midi]{
+ font-size:11px;letter-spacing:-.4px;
+ &[data-black=true]{font-size:10px;writing-mode:vertical-rl;flex-direction:row;justify-content:flex-end;gap:4px}
+}
+
+@media(max-width:650px){
+ .key-bed[data-full=true] .key-row{min-width:1872px!important}
+ .key-bed[data-full=true] .key-row button[data-midi][data-black=true]{writing-mode:horizontal-tb;flex-direction:column}
+}
