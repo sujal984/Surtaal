@@ -106,7 +106,7 @@ With the app running and Python Playwright and Chromium installed, run `python t
 Add a unique route ID and zone definitions to `src/instruments/registry.ts`. Coordinates use a 1000 by 500 drawing space. Round dimensions are radii, rectangular dimensions are full widths and heights. Add artwork to Art.tsx, hit and anchor overrides as necessary, gestures to Stage.tsx and voice behavior to engine/audio.ts. Add tests, review the coverage changes and populate rights before adding any distributed samples. The test command with `-- --write` regenerates the **empty** manifest and should only be used before recording metadata is entered. Use `npm test -- --require-samples` as the recording release gate.
  
 ## Play Along
-
+ 
 ![Play Along library](docs/library.png)
 
 Open [the story guide](docs/play-along.md) for the three stories, making cues, adding isolated stems, recording layers and backing up projects.
