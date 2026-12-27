@@ -22,6 +22,7 @@ import Stage from "./Stage";
 import InstrumentSettings from "./InstrumentSettings";
 import Takes from "./Takes";
 import Practice, { practiceModes, type PracticeHash } from "./Practice";
+import AmbientRosettes from "./AmbientRosettes";
 import { defaults, read, type Settings, type Update } from "./settings";
 import css from "./studio.module.scss";
 import dynamic from "next/dynamic";
@@ -244,7 +245,7 @@ export default function Studio({ id }: { id: string }) {
     [p, setP] = useState(defaults),
     [panel, setPanel] = useState(""),
     [practice, setPractice] = useState(false),
-    [tab, setTab] = useState<PracticeHash>("#practice"),
+    [tab, setTab] = useState<PracticeHash>("#tunes"),
     [focusMode, setFocusMode] = useState(false),
     [other, setOther] = useState(""),
     [which, setWhich] = useState(0),
@@ -273,13 +274,20 @@ export default function Studio({ id }: { id: string }) {
   useEffect(() => {
     function go() {
       setTandav(location.hash === "#tandav");
-      if (Object.hasOwn(practiceModes, location.hash)) {
+      if (
+        location.hash === "#practice" ||
+        Object.hasOwn(practiceModes, location.hash)
+      ) {
         halt();
         setOther("");
         setWhich(0);
         setSplit(false);
         setAlong(false);
-        setTab(location.hash as PracticeHash);
+        setTab(
+          location.hash === "#practice"
+            ? "#tunes"
+            : (location.hash as PracticeHash),
+        );
         setPractice(true);
         return;
       }
@@ -515,7 +523,7 @@ export default function Studio({ id }: { id: string }) {
         </div>
       </header>
       <Takes
-        hidden={along}
+        hidden={along || practice}
         instrument={b ? a.name + " + " + b.name : a.name}
         settings={p}
       />
@@ -614,6 +622,7 @@ export default function Studio({ id }: { id: string }) {
         </div>
       )}
       <article>
+        <AmbientRosettes />
         {(b ? [a, b] : [a]).map((s, i) => (
           <Stage
             practice={practice}

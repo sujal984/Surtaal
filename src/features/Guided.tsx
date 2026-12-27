@@ -6,11 +6,17 @@ import {
   RotateCcw,
   Square,
   ChevronRight,
+  Star,
 } from "lucide-react";
 import { components, notes, type Spec } from "../instruments/registry";
 import { values, inScale } from "../engine/parameters";
 import * as audio from "../engine/audio";
 import type { Settings } from "./settings";
+import {
+  readTuneScore,
+  tunesForInstrument,
+  tuneScoreKey,
+} from "./tunes";
 
 export type PracticeProps = {
   s: Spec;
@@ -73,37 +79,79 @@ export function Progress({
   s,
   p,
   start,
-}: PracticeProps & { start: (level: number) => void }) {
+  startTune,
+}: PracticeProps & {
+  start: (level: number) => void;
+  startTune: (tuneId: string) => void;
+}) {
   const rows = exercises(s, p).map((drill) => ({
     ...drill,
     ...readScore(scoreKey(s.id, drill)),
   }));
+  const tuneRows = tunesForInstrument(s).map((tune) => ({
+    ...tune,
+    ...readTuneScore(tuneScoreKey(s.id, tune.id)),
+  }));
   const completed = rows.filter((row) => row.rounds > 0).length;
-  const rounds = rows.reduce((sum, row) => sum + row.rounds, 0);
+  const tunesDone = tuneRows.filter((row) => row.rounds > 0).length;
+  const rounds =
+    rows.reduce((sum, row) => sum + row.rounds, 0) +
+    tuneRows.reduce((sum, row) => sum + row.rounds, 0);
   return (
     <div className="practice-progress">
       <strong>
-        {s.name} · {completed} of {rows.length} exercises completed
+        {s.name} · {tunesDone} of {tuneRows.length} tunes · {completed} of{" "}
+        {rows.length} exercises
       </strong>
-      {rows.map((row, i) => (
-        <button
-          key={row.name}
-          aria-label={
-            row.name + (row.rounds ? " Best " + row.best + "%" : " Try it")
-          }
-          onClick={() => start(i)}
-        >
-          <span>{row.name}</span>
-          <span className="accuracy" aria-hidden="true">
-            <span style={{ width: row.best + "%" }} />
-          </span>
-          <span>{row.rounds ? "Best " + row.best + "%" : "Try it"}</span>
-          <ChevronRight size={15} />
-        </button>
-      ))}
+      <div className="progress-grid">
+        {tuneRows.map((row) => (
+          <button
+            key={row.id}
+            aria-label={
+              row.name + (row.rounds ? " Best " + row.best + "%" : " Learn")
+            }
+            onClick={() => startTune(row.id)}
+          >
+            <span>{row.name}</span>
+            <span className="accuracy" aria-hidden="true">
+              <span style={{ width: row.best + "%" }} />
+            </span>
+            <span className="progress-right">
+              {row.stars > 0 && (
+                <span className="mini-stars" aria-hidden="true">
+                  {Array.from({ length: row.stars }, (_, i) => (
+                    <Star key={i} size={11} fill="currentColor" />
+                  ))}
+                </span>
+              )}
+              {row.rounds ? row.best + "%" : "Learn"}
+            </span>
+            <ChevronRight size={15} />
+          </button>
+        ))}
+      </div>
+      <strong className="section-sub">Guided exercises</strong>
+      <div className="progress-grid">
+        {rows.map((row, i) => (
+          <button
+            key={row.name}
+            aria-label={
+              row.name + (row.rounds ? " Best " + row.best + "%" : " Try it")
+            }
+            onClick={() => start(i)}
+          >
+            <span>{row.name}</span>
+            <span className="accuracy" aria-hidden="true">
+              <span style={{ width: row.best + "%" }} />
+            </span>
+            <span>{row.rounds ? "Best " + row.best + "%" : "Try it"}</span>
+            <ChevronRight size={15} />
+          </button>
+        ))}
+      </div>
       <small>
-        {rounds} {rounds === 1 ? "round" : "rounds"} · Progress for these
-        exercises stays in this browser
+        {rounds} {rounds === 1 ? "round" : "rounds"} · Progress stays in this
+        browser
       </small>
     </div>
   );
@@ -140,6 +188,8 @@ function Round({
   const [stats, score] = useState(() => readScore(id)),
     [saved, persisted] = useState(true);
   const [feedback, say] = useState("");
+  const [wrongFlash, setWrongFlash] = useState(false);
+  const wrongTimer = useRef<number | undefined>(undefined);
   const cursor = useRef(0),
     wrong = useRef(0);
   const playing = preview >= 0,
@@ -178,8 +228,22 @@ function Round({
       ) {
         mistakes(++wrong.current);
         say("Try " + name(target) + " again");
+        setWrongFlash(true);
+        window.clearTimeout(wrongTimer.current);
+        wrongTimer.current = window.setTimeout(() => setWrongFlash(false), 560);
+        window.dispatchEvent(
+          new CustomEvent("practice-feedback", {
+            detail: { type: "wrong", i, pitch },
+          }),
+        );
         return;
       }
+      setWrongFlash(false);
+      window.dispatchEvent(
+        new CustomEvent("practice-feedback", {
+          detail: { type: "correct", i, pitch },
+        }),
+      );
       say("");
       advance(++cursor.current);
       if (cursor.current === steps.length) {
@@ -200,7 +264,10 @@ function Round({
       }
     }
     window.addEventListener("stroke", strike);
-    return () => window.removeEventListener("stroke", strike);
+    return () => {
+      window.removeEventListener("stroke", strike);
+      window.clearTimeout(wrongTimer.current);
+    };
   }, [playing, done, id, name, steps, stats]);
   useEffect(() => {
     if (!playing) return;
@@ -290,6 +357,7 @@ function Round({
             key={n}
             aria-current={active === n ? "step" : undefined}
             data-complete={!playing && n < step}
+            data-wrong={!playing && active === n && wrongFlash}
           >
             {!playing && n < step ? <Check size={13} /> : <span>{key(i)}</span>}
             {name(i)}

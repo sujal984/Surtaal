@@ -2,14 +2,16 @@ import { useState, useEffect, useRef } from "react";
 import { noteName } from "./Keybed";
 import * as audio from "../engine/audio";
 import Guided, { Progress, type PracticeProps } from "./Guided";
+import TuneTutor from "./TuneTutor";
 const cycles = [
   ["Dadra", 6, 3],
   ["Keharwa", 8, 4],
   ["Teentaal", 16, 4],
 ] as const;
 export const practiceModes = {
-  "#practice": "Timing",
+  "#tunes": "Learn tunes",
   "#guided": "Guided exercises",
+  "#timing": "Timing",
   "#progress": "Progress",
 } as const;
 export type PracticeHash = keyof typeof practiceModes;
@@ -20,6 +22,7 @@ export default function Practice({
 }: PracticeProps & { tab: PracticeHash; onTab: (tab: PracticeHash) => void }) {
   const mode = practiceModes[tab];
   const [level, setLevel] = useState(0);
+  const [tuneId, setTuneId] = useState<string | undefined>(undefined);
   return (
     <aside>
       <div className="practice-switch">
@@ -31,12 +34,18 @@ export default function Practice({
       </div>
       {mode === "Timing" ? (
         <Timing {...props} />
+      ) : mode === "Learn tunes" ? (
+        <TuneTutor {...props} tuneId={tuneId} setTuneId={setTuneId} />
       ) : mode === "Progress" ? (
         <Progress
           {...props}
           start={(n) => {
             setLevel(n);
             onTab("#guided");
+          }}
+          startTune={(id) => {
+            setTuneId(id);
+            onTab("#tunes");
           }}
         />
       ) : (

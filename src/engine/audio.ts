@@ -193,7 +193,10 @@ export function releaseAt(owner:string,t:number){
 }
 export function pedalUp() {
   voices.forEach((v) => {
-    if (v.tail) end(v);
+    if (v.tail) {
+      v.tail = false;
+      end(v, 0.008 + v.damper * 0.0007);
+    }
   });
 }
 export function bend(owner: string, cents: number) {

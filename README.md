@@ -1,11 +1,32 @@
 # Surtaal
 
-An interactive Next.js studio with 31 instruments, touch controls, 3D models and Play Along. Run with Node 24 and npm.
+**Surtaal** is a browser-based virtual instrument studio and interactive music trainer built with Next.js, React, Three.js, and Web Audio. It lets you play **31 Indian and Western instruments** directly on your computer keyboard, mouse, or touchscreen, learn famous melodies and Bollywood songs step-by-step with a guided finger tutor, play along with interactive stories, jam in Duo mode, and record or mix multi-track takes—all locally in the browser with no login, microphone, database, or external audio server required.
+
+### What this system includes
+- **31 playable instruments** — Tabla, Damru, Dholak, Piano, Harmonium, Guitar, Bass, Sitar, Violin, Bansuri, Acoustic Drum Kit, Bongos, Manjira, Marimba, Xylophone, and more, in both **2D illustrated** and **3D WebGL** views.
+- **Practice & Learn Tunes** — A simplified, typing-tutor–style learning mode (`#tunes`) with predefined melodies (Happy Birthday, Happy New Year, Twinkle Twinkle, Jana Gana Mana, and Bollywood classics like Kal Ho Naa Ho, Tum Hi Ho, Tujhe Dekha To, and Lag Ja Gale), plus **Guided exercises** (`#guided`), **Timing / Taal** practice (`#timing`), and saved **Progress** (`#progress`) with stars and accuracy.
+- **Play Along** — Story-based play-along tracks with visual cues and isolated stems.
+- **Duo Mode** — Play two instruments side by side on one screen (including split-keyboard mode with Tabla).
+- **Record & Mix** — Capture studio audio locally to IndexedDB via `MediaRecorder`, review waveforms, align up to four takes in the Mixer, and export stereo WAV files.
+
+### Tech stack
+- **Framework**: Next.js 16 (App Router), React 19, TypeScript, SCSS
+- **Audio**: Web Audio API & Tone.js (real-time synthesis + optional local sample slots)
+- **3D & Icons**: Three.js, Lucide icons, DM Sans via Fontsource
+- **Storage**: Browser `localStorage` (settings & progress) and `IndexedDB` (recorded takes)
+
+## Quick start
+
+Run with Node 24 and npm:
 
 ```sh
 npm ci
 npm run dev
 ```
+
+Both `npm run dev` and `npm start` use [run-next.mjs](scripts/run-next.mjs) to automatically pick the next available port starting at `3000` if port `3000` is already busy (pass `--port` / `-p` or set `PORT` to force a specific port).
+
+For deployment on Vercel, [vercel.json](vercel.json) is configured for Next.js using `npm install` and `npm run build`.
 
 On this network open [Surtaal](http://192.168.1.14:3000/) or [The Monsoon Train](http://192.168.1.14:3000/play/tabla#train). The dev server binds to all interfaces. Only use it on a trusted network. Next.js reads the machine’s IPv4 addresses when it starts, so restart after a network change. Devices need a route to the host and permission through the firewall. Each browser and origin has separate local projects and settings.
 
@@ -44,9 +65,15 @@ The chromatic window uses A W S E D F T G Y H U J K from C to upper C. Z and X s
 
 ## Practice and Duo
 
-Switch instruments without leaving the current practice tab. Use Tap tempo to set the pace with two or more taps. Tempo, taal, count-in and tolerance are remembered locally. Append `#practice`, `#guided` or `#progress` to any instrument URL to open a practice tab directly.
+Clicking **Practice** opens a simplified learning view centered on the **Learn tunes** tutor (`#tunes`), hiding secondary stage controls and the recording bar so you can focus on the notes. Use the tabs to switch between:
+- **Learn tunes** (`#tunes`) — Step-by-step guided songs inspired by typing tutors: shows the upcoming note ribbon, a **two-hand finger guide** highlighting which hand and finger to use, live progress bar, accuracy, streak, and `Slow` / `Normal` / `Fast` Listen previews. Includes Festive (*Happy Birthday*, *Happy New Year*), Classics (*Twinkle Twinkle*, *Jana Gana Mana*), and Bollywood (*Kal Ho Naa Ho*, *Tum Hi Ho*, *Tujhe Dekha To*, *Lag Ja Gale*) melodies, plus rhythm grooves for drums and string arpeggios for guitar/bass.
+- **Guided exercises** (`#guided`) — Short warm-up drills with Listen previews and accuracy tracking.
+- **Timing** (`#timing`) — Taal and metronome practice (Dadra 6-beat, Keharwa 8-beat, Teentaal 16-beat) with Tap tempo, count-in, and millisecond tolerance.
+- **Progress** (`#progress`) — Completed rounds, best accuracy, and star ratings stored locally in this browser.
 
-Choose a target in Practice and play without starting for untimed recognition. Start plays an accented click with a matching visual beat. Dadra groups six into threes, Keharwa groups eight into fours and Teentaal groups sixteen into fours. Sam marks the return, khali marks the wave. Change the BPM, count-in or tolerance as needed. In **Guided exercises**, press Listen to preview a sequence. Play the highlighted positions in order. A missed step waits for another attempt. Accuracy is the number of steps divided by the number of attempts. **Progress** shows completed rounds and personal bests for the current instrument and exercise patterns. Selecting a row starts that exercise.
+Switch instruments without leaving the current practice tab. Existing `#practice` links automatically open **Learn tunes** (`#tunes`).
+
+Choose a target in Timing and play without starting for untimed recognition. Start plays an accented click with a matching visual beat. Dadra groups six into threes, Keharwa groups eight into fours and Teentaal groups sixteen into fours. Sam marks the return, khali marks the wave. Change the BPM, count-in or tolerance as needed. In **Guided exercises**, press Listen to preview a sequence. Play the highlighted positions in order. A missed step waits for another attempt. Accuracy is the number of steps divided by the number of attempts. **Progress** shows completed rounds and personal bests for the current instrument and exercise patterns. Selecting a row starts that exercise.
 
 On the 2D piano, electric piano, harmonium, organ or pad, select the keyboard range to switch between one to four octaves or all 88 keys. Use Z and X to move the computer keyboard mapping. Drag the slider below the keys to explore the full range on narrow screens.
 
@@ -85,4 +112,3 @@ Add a unique route ID and zone definitions to `src/instruments/registry.ts`. Coo
 Open [the story guide](docs/play-along.md) for the three stories, making cues, adding isolated stems, recording layers and backing up projects.
 
 See [verification](docs/verification.md) for checks and remaining work.
-"# Surtaal" 

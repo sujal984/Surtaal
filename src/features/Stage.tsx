@@ -132,7 +132,74 @@ useDrone(drone&&!p.visual,sound.tonic,id==="tanpura"&&sound.voice===1,p.sounds.t
       window.removeEventListener("halt", cancel);
     };
   }, [id]);
-  const classic=keysMode&&!three&&sound.method==="Classic"
+    const [feedback, setFeedback] = useState<{
+      type: "wrong" | "correct";
+      i: number;
+      pitch?: number;
+    } | null>(null);
+    useEffect(() => {
+      let timer: number | undefined;
+      function onFeedback(e: Event) {
+        const detail = (e as CustomEvent).detail as {
+          type: "wrong" | "correct";
+          i: number;
+          pitch?: number;
+        };
+        setFeedback(detail);
+        window.clearTimeout(timer);
+        timer = window.setTimeout(
+          () => setFeedback(null),
+          detail.type === "wrong" ? 560 : 320,
+        );
+      }
+      function onHalt() {
+        window.clearTimeout(timer);
+        setFeedback(null);
+      }
+      window.addEventListener("practice-feedback", onFeedback);
+      window.addEventListener("halt", onHalt);
+      return () => {
+        window.clearTimeout(timer);
+        window.removeEventListener("practice-feedback", onFeedback);
+        window.removeEventListener("halt", onHalt);
+      };
+    }, []);
+    useEffect(() => {
+      if (!practice) return;
+      function onTuneConfig(e: Event) {
+        const detail = (e as CustomEvent).detail as {
+          octave?: number;
+          span?: number;
+          tonic?: number;
+          scale?: typeof sound.scale;
+          labels?: typeof sound.labels;
+        };
+        if (detail.octave !== undefined && pitched) {
+          setOct(
+            Math.max(
+              keysMode ? 1 : 3,
+              Math.min(keysMode ? 7 : 5, detail.octave),
+            ),
+          );
+        }
+        if (keysMode && (detail.span || detail.tonic !== undefined || detail.scale || detail.labels)) {
+          const patch: Partial<typeof sound> = {};
+          if (detail.span !== undefined) patch.span = detail.span;
+          if (detail.tonic !== undefined) patch.tonic = detail.tonic;
+          if (detail.scale !== undefined) patch.scale = detail.scale;
+          if (detail.labels !== undefined) patch.labels = detail.labels;
+          update({
+            sounds: {
+              ...p.sounds,
+              [id]: { ...values(id, p.sounds[id]), ...patch },
+            },
+          });
+        }
+      }
+      window.addEventListener("tune-config", onTuneConfig);
+      return () => window.removeEventListener("tune-config", onTuneConfig);
+    }, [practice, pitched, keysMode, id, p.sounds, update, sound]);
+    const classic=keysMode&&!three&&sound.method==="Classic"
   const baseOct=classic?Math.max(0,Math.min(8-sound.span,oct-Math.floor((sound.span-1)/2))):oct
   function keySettings(change:Partial<typeof sound>){
     clear()
@@ -574,6 +641,8 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
       data-on={
         active.includes(i) || (marks.length > 0 && history[0] === names[i])
       }
+      data-wrong={feedback?.type === "wrong" && feedback.i === i}
+      data-hit={feedback?.type === "correct" && feedback.i === i}
       data-tail={tails.includes(i)}
       aria-label={s.name + " " + names[i] + " " + keys[i]}
       onPointerDown={(e) => down(e, i)}
@@ -780,7 +849,7 @@ begin(String(e.pointerId),index,pt,e.shiftKey,undefined,sound.velocity==="Touch 
         </div>
       )}
       <div className={css.scene}>
-{keysMode&&!three&&<Keybed guideMidi={guideMidi} baseOct={baseOct} sound={sound} oct={oct} keys={keys} guide={guide} ghost={ghost} upcoming={upcoming} held={playingPitches} play={(k,n,y)=>{select();refocus();begin(k,n===12*(oct+2)?12:n%12,undefined,false,n,sound.velocity==="Touch height"?.4+y:1)}} release={finish} mirror={p.mirror}/>}
+{keysMode&&!three&&<Keybed guideMidi={guideMidi} baseOct={baseOct} sound={sound} oct={oct} keys={keys} guide={guide} ghost={ghost} upcoming={upcoming} wrongMidi={feedback?.type==="wrong"?feedback.pitch:null} wrongPos={feedback?.type==="wrong"&&feedback.pitch===undefined?feedback.i:null} hitMidi={feedback?.type==="correct"?feedback.pitch:null} hitPos={feedback?.type==="correct"&&feedback.pitch===undefined?feedback.i:null} held={playingPitches} play={(k,n,y)=>{select();refocus();begin(k,n===12*(oct+2)?12:n%12,undefined,false,n,sound.velocity==="Touch height"?.4+y:1)}} release={finish} mirror={p.mirror}/>}
         {three && (
           <Viewer
             s={s}

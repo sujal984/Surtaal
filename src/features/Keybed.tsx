@@ -10,6 +10,10 @@ type Props = {
   guide?: number;
   ghost: number[];
   upcoming?: number;
+  wrongMidi?: number | null;
+  wrongPos?: number | null;
+  hitMidi?: number | null;
+  hitPos?: number | null;
   held: number[];
   play: (k: string, n: number, pressure: number) => void;
   release: (k: string) => void;
@@ -27,6 +31,10 @@ export default function Keybed({
   guide,
   ghost,
   upcoming,
+  wrongMidi,
+  wrongPos,
+  hitMidi,
+  hitPos,
   held,
   play,
   release,
@@ -147,6 +155,16 @@ export default function Keybed({
                 ghost.includes(pos)
               }
               data-next={upcoming === pos}
+              data-wrong={
+                wrongMidi !== undefined && wrongMidi !== null
+                  ? wrongMidi === n
+                  : wrongPos === pos
+              }
+              data-hit={
+                hitMidi !== undefined && hitMidi !== null
+                  ? hitMidi === n
+                  : hitPos === pos
+              }
               data-guide={c.mode.startsWith("Scale") && inScale(n, c)}
               style={
                 grid

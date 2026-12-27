@@ -60,23 +60,6 @@ $gold: #996729;
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    &:before,
-    &:after {
-      content: "";
-      position: absolute;
-      top: 45%;
-      left: 0;
-      width: min(39vw, 580px);
-      aspect-ratio: 1;
-      background: url(/rosette.svg) center/contain no-repeat;
-      opacity: 0.19;
-      transform: translate(-59%, -50%);
-      z-index: -1;
-    }
-    &:after {
-      left: 100%;
-      transform: translate(-41%, -50%);
-    }
   }
   footer {
     padding: 0 4%;
@@ -516,13 +499,23 @@ $gold: #996729;
 }
 .app[data-practice="true"] {
   .stage {
-    padding-top: 10px;
+    padding-top: 6px;
   }
+  .title {
+    margin: 4px 0 2px;
+    transform: scale(0.88);
+  }
+  .hint {
+    margin: 0 0 6px;
+  }
+  .options,
   .deck {
-    margin-bottom: 12px;
+    display: none;
   }
   .scene {
-    min-height: 200px;
+    min-height: 185px;
+    max-width: 980px;
+    margin: 0 auto;
   }
 }
 .app[data-duo="true"] {
